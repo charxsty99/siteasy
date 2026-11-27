@@ -1,5 +1,18 @@
 {
   "projects": {
     "default": "siteasy-web"
-  }
+  },
+  "targets": {
+    "siteasy-web": {
+      "hosting": {
+        "siteasy-id": [
+          "siteasy-id"
+        ],
+        "siteasy-web": [
+          "siteasy-web"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }
