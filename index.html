@@ -21,16 +21,28 @@
     <div class="blob blob--mint"></div>
   </div>
 
+ 
   <!-- A. Announcement Bar -->
-  <div class="announcement-bar" role="region" aria-label="Pengumuman">
+  <div class="announcement-bar" role="region" aria-label="Pengumuman project baru">
     <div class="container announcement-bar__inner">
-      <span class="announcement-badge">Open Slot</span>
-      <p class="announcement-text">
-        Siteasy membuka slot inquiry &amp; project baru untuk kebutuhan tugas, portofolio, maupun proyek digitalmu!
-      </p>
-      <a href="#contact" class="announcement-link" data-wa-intent="general">
-        Tanya Slot Sekarang &rarr;
+
+      <span class="announcement-badge">OPEN FOR PROJECTS</span>
+
+      <div class="announcement-marquee">
+        <div class="announcement-marquee__track">
+          <span>
+            We're Open! Kami menerima project baru untuk tugas kuliah, portofolio, dan proyek kampus.
+          </span>
+          <span aria-hidden="true">
+           We're Open! Kami menerima project baru untuk tugas kuliah, portofolio, dan proyek kampus.
+          </span>
+        </div>
+      </div>
+
+      <a href="#home-cta" class="announcement-link">
+        Konsultasi sekarang <span aria-hidden="true">&rarr;</span>
       </a>
+
     </div>
   </div>
 
@@ -47,12 +59,12 @@
 
       <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
         <ul class="nav-list">
-          <li><a href="#home" class="nav-link">Home</a></li>
-          <li><a href="#services" class="nav-link">Services</a></li>
-          <li><a href="#packages" class="nav-link">Packages</a></li>
-          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
-          <li><a href="#faq" class="nav-link">FAQ</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#services" class="nav-link">Services</a></li>
+          <li><a href="index.html#packages" class="nav-link">Pilih Website</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
         <div class="nav-menu__mobile-cta">
           <a href="#" class="btn btn--primary btn--full" data-wa-intent="start">
@@ -288,344 +300,233 @@
       </div>
     </section>
 
-    <!-- E. Packages Section -->
-    <section class="section packages" id="packages">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow eyebrow--peach">Packages</span>
-          <h2 class="section-title">Pilih Paket yang Paling Pas dengan Brief-mu</h2>
-          <p class="section-subtitle">
-            Setiap proyek punya ruang lingkup yang berbeda. Konsultasikan kebutuhanmu terlebih dahulu agar kami bisa memberikan estimasi terbaik.
-          </p>
+    <!-- E. Choose Your Website Section -->
+<section class="section packages" id="packages">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <span class="section-eyebrow eyebrow--peach">Our Website Options</span>
+      <h2 class="section-title">Pilih Website Anda</h2>
+      <p class="section-subtitle">
+        Pilih paket website yang sudah kami siapkan atau tentukan sendiri
+        kebutuhan website sesuai keinginan Anda.
+      </p>
+    </div>
+
+    <div class="website-choice__grid">
+
+      <!-- Option 1: Ready Packages -->
+      <article class="website-choice-card website-choice-card--packages reveal">
+        <div class="website-choice-card__icon">
+          <span>01</span>
         </div>
 
-        <div class="packages__grid">
-          <!-- Package 1: Basic -->
-          <article class="package-card reveal">
-            <div class="package-card__header">
-              <span class="package-badge badge-soft--blue">Starter Choice</span>
-              <h3 class="package-card__name">Basic</h3>
-              <p class="package-card__tagline">Pas untuk tugas single-page, profil singkat, atau landing page cepat.</p>
-              <div class="package-card__price">
-                <span class="price-label">By Request</span>
-                <span class="price-note">Disesuaikan dengan kompleksitas desain</span>
-              </div>
-            </div>
-            <ul class="package-card__features">
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>One-page website</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Responsive layout</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Basic UI design</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Simple CTA</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Source code handover</span>
-              </li>
-            </ul>
-            <a href="#" class="btn btn--secondary btn--full" data-wa-package="Basic">
-              Konsultasi Paket Basic
-            </a>
-          </article>
+        <span class="package-badge badge-soft--purple">Ready Packages</span>
 
-          <!-- Package 2: Standard (Highlighted) -->
-          <article class="package-card package-card--featured reveal reveal--delay">
-            <div class="package-card__ribbon">Most Popular</div>
-            <div class="package-card__header">
-              <span class="package-badge badge-soft--purple">Best for Projects</span>
-              <h3 class="package-card__name">Standard</h3>
-              <p class="package-card__tagline">Ideal untuk proyek kuliah multi-halaman, showcase tim, atau web interaktif ringan.</p>
-              <div class="package-card__price">
-                <span class="price-label">Custom Quote</span>
-                <span class="price-note">Estimasi jelas setelah diskusi brief</span>
-              </div>
-            </div>
-            <ul class="package-card__features">
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Multi-page website</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>More detailed UI design</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Simple interactive features</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Responsive layout</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Source code handover</span>
-              </li>
-            </ul>
-            <a href="#" class="btn btn--primary btn--full" data-wa-package="Standard">
-              Konsultasi Paket Standard
-            </a>
-          </article>
+        <h3 class="website-choice-card__title">Pilih Paket</h3>
 
-          <!-- Package 3: Custom -->
-          <article class="package-card reveal reveal--delay-2">
-            <div class="package-card__header">
-              <span class="package-badge badge-soft--mint">Flexible Scope</span>
-              <h3 class="package-card__name">Custom</h3>
-              <p class="package-card__tagline">Untuk kebutuhan spesifik yang memerlukan struktur atau alur kerja khusus.</p>
-              <div class="package-card__price">
-                <span class="price-label">By Request</span>
-                <span class="price-note">Berdasarkan brief &amp; tinjauan teknis</span>
-              </div>
-            </div>
-            <ul class="package-card__features">
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Scope berdasarkan kebutuhan klien</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Fitur dan desain disesuaikan</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Estimasi biaya dan waktu berdasarkan brief</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Tinjauan kelayakan teknis sebelum mulai</span>
-              </li>
-              <li>
-                <span class="check-icon">&#10003;</span>
-                <span>Source code handover &amp; panduan dasar</span>
-              </li>
-            </ul>
-            <a href="#" class="btn btn--secondary btn--full" data-wa-package="Custom">
-              Diskusikan Kebutuhan Custom
-            </a>
-          </article>
-        </div>
-
-        <p class="packages__disclaimer reveal">
-          *Catatan: Untuk fitur kompleks seperti payment gateway, dashboard admin, atau integrasi database, tim kami akan meninjau kebutuhan dan ruang lingkup proyek terlebih dahulu sebelum memberikan kesepakatan pengerjaan.
+        <p class="website-choice-card__desc">
+          Pilih paket Basic, Standard, atau Custom yang telah disiapkan
+          sesuai kebutuhan pembuatan website Anda.
         </p>
-      </div>
-    </section>
 
-    <!-- F. How It Works Section -->
-    <section class="section how-it-works" id="how-it-works">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow eyebrow--mint">How It Works</span>
-          <h2 class="section-title">Alur Kerja Transparan dari Ide Hingga Jadi</h2>
-          <p class="section-subtitle">
-            Enam langkah terstruktur supaya kamu selalu tahu progres website-mu tanpa perlu khawatir soal miskomunikasi.
-          </p>
+        <ul class="package-card__features">
+          <li><span class="check-icon">&#10003;</span><span>3 pilihan paket website</span></li>
+          <li><span class="check-icon">&#10003;</span><span>Ruang lingkup pengerjaan jelas</span></li>
+          <li><span class="check-icon">&#10003;</span><span>Pilihan Local Only atau Deploy</span></li>
+        </ul>
+
+        <button
+          type="button"
+          class="btn btn--primary btn--full"
+          id="openPackagesModal"
+        >
+          Lihat Pilihan Paket
+        </button>
+      </article>
+
+      <!-- Option 2: Build Your Own -->
+      <article class="website-choice-card website-choice-card--custom reveal reveal--delay">
+        <div class="website-choice-card__icon">
+          <span>02</span>
         </div>
 
-        <div class="steps-grid">
-          <div class="step-card reveal">
-            <div class="step-card__number step-num--1">01</div>
-            <h3 class="step-card__title">Consultation</h3>
-            <p class="step-card__desc">Klien menyampaikan kebutuhan, tujuan website, referensi tampilan, serta tenggat waktu yang diharapkan.</p>
-          </div>
+        <span class="package-badge badge-soft--mint">Flexible Scope</span>
 
-          <div class="step-card reveal reveal--delay">
-            <div class="step-card__number step-num--2">02</div>
-            <h3 class="step-card__title">Planning</h3>
-            <p class="step-card__desc">Scope pengerjaan, rincian fitur, estimasi biaya, dan timeline disepakati bersama sebelum proses dimulai.</p>
-          </div>
+        <h3 class="website-choice-card__title">Buat Website Sendiri</h3>
 
-          <div class="step-card reveal reveal--delay-2">
-            <div class="step-card__number step-num--3">03</div>
-            <h3 class="step-card__title">Design</h3>
-            <p class="step-card__desc">Pembuatan konsep UI/UX yang modern, selaras dengan karakter proyek, dan nyaman dilihat di berbagai perangkat.</p>
-          </div>
+        <p class="website-choice-card__desc">
+          Tentukan jenis, jumlah halaman, struktur, dan kebutuhan website
+          Anda. Kami akan membantu menghitung perkiraan biayanya.
+        </p>
 
-          <div class="step-card reveal">
-            <div class="step-card__number step-num--4">04</div>
-            <h3 class="step-card__title">Development</h3>
-            <p class="step-card__desc">Website mulai dikembangkan menggunakan struktur kode yang bersih, rapi, dan responsif.</p>
-          </div>
+        <ul class="package-card__features">
+          <li><span class="check-icon">&#10003;</span><span>Struktur website sesuai kebutuhan</span></li>
+          <li><span class="check-icon">&#10003;</span><span>Pilihan fitur tambahan</span></li>
+          <li><span class="check-icon">&#10003;</span><span>Estimasi biaya langsung</span></li>
+        </ul>
 
-          <div class="step-card reveal reveal--delay">
-            <div class="step-card__number step-num--5">05</div>
-            <h3 class="step-card__title">Testing</h3>
-            <p class="step-card__desc">Pengecekan tampilan, fungsionalitas tombol, responsivitas layar, serta revisi sesuai kesepakatan awal.</p>
-          </div>
+        <a
+          href="build-your-website.html"
+          class="btn btn--secondary btn--full"
+        >
+          Mulai Buat Website
+        </a>
+      </article>
 
-          <div class="step-card reveal reveal--delay-2">
-            <div class="step-card__number step-num--6">06</div>
-            <h3 class="step-card__title">Handover</h3>
-            <p class="step-card__desc">Source code lengkap beserta panduan penggunaan dasar diserahkan kepada klien dengan rapi.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+    </div>
 
-    <!-- G. Source Code & Handover Section -->
-    <section class="section handover" id="handover">
-      <div class="container">
-        <div class="handover-box reveal">
-          <div class="handover-box__content">
-            <span class="section-eyebrow eyebrow--lavender">Deliverables &amp; Transparency</span>
-            <h2 class="handover-box__title">Source Code &amp; Handover yang Jelas Sejak Awal</h2>
-            <p class="handover-box__desc">
-              Setelah proyek selesai dan disetujui, seluruh file <strong>source code website</strong> beserta <strong>panduan penggunaan dasar</strong> (cara menjalankan, mengedit teks/gambar, hingga cara deploy) akan diserahkan sepenuhnya kepada kamu.
-            </p>
-            <div class="handover-notice">
-              <div class="handover-notice__icon" aria-hidden="true">&#9432;</div>
-              <p>
-                <strong>Informasi Layanan Lanjutan:</strong> Layanan maintenance rutin, pembaruan konten berkala, atau penambahan fitur baru setelah serah terima <strong>tidak otomatis termasuk</strong> dalam paket pembuatan awal, namun dapat didiskusikan secara terpisah jika dibutuhkan.
-              </p>
-            </div>
-          </div>
+    <p class="packages__disclaimer reveal">
+      <strong class="warning-title">Perlu Diketahui:</strong>
+      Siteasy menyediakan jasa pembuatan website hingga proses serah terima.
+      Setelah serah terima, <strong>layanan maintenance, perbaikan bug, dan pembaruan website tidak tersedia</strong>.
+      Website beserta source code akan diserahkan kepada klien untuk
+      <strong>dikelola secara mandiri</strong>.
+    </p>
 
-          <div class="handover-box__cards">
-            <div class="deliverable-item">
-              <div class="deliverable-item__icon bg-soft-purple">&#128193;</div>
-              <div>
-                <h4>Full Project Files</h4>
-                <p>Struktur folder HTML, CSS, JS, dan aset terorganisir rapi dan mudah dipelajari.</p>
-              </div>
-            </div>
-            <div class="deliverable-item">
-              <div class="deliverable-item__icon bg-soft-mint">&#128214;</div>
-              <div>
-                <h4>Panduan Penggunaan Dasar</h4>
-                <p>Dokumentasi singkat untuk membuka project secara lokal maupun mengunggahnya ke platform hosting gratis.</p>
-              </div>
-            </div>
-            <div class="deliverable-item">
-              <div class="deliverable-item__icon bg-soft-peach">&#127760;</div>
-              <div>
-                <h4>Siap Dipublikasikan</h4>
-                <p>Kompatibel untuk deployment cepat melalui GitHub Pages, Vercel, maupun Netlify.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+  </div>
+</section>
 
-    <!-- H. FAQ Section -->
-    <section class="section faq" id="faq">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-eyebrow eyebrow--purple">FAQ</span>
-          <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
-          <p class="section-subtitle">
-            Masih ragu atau ingin memastikan detail layanan Siteasy? Cek jawaban dari pertanyaan umum berikut.
-          </p>
-        </div>
 
-        <div class="faq-list reveal" id="faqList">
-          <!-- FAQ 1 -->
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Apakah Siteasy melayani mahasiswa?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>
-                Ya, tentu saja! Mahasiswa adalah fokus utama Siteasy. Kami membantu pembuatan website untuk kebutuhan tugas mata kuliah, proyek kelompok, portofolio personal, hingga website presentasi acara atau organisasi kampus dengan komunikasi yang santai dan mudah dipahami.
-              </p>
-            </div>
-          </div>
+<!-- Package Selection Modal -->
+<div class="package-modal" id="packagesModal" aria-hidden="true">
+  <div class="package-modal__overlay" data-close-modal></div>
 
-          <!-- FAQ 2 -->
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Apakah website bisa diakses secara online?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>
-                Bisa. Website yang kami buat siap dipublikasikan secara online melalui layanan static hosting seperti Vercel, Netlify, atau GitHub Pages sehingga bisa diakses lewat link browser saat presentasi maupun dicantumkan di CV.
-              </p>
-            </div>
-          </div>
+  <div
+    class="package-modal__dialog"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="packageModalTitle"
+  >
+    <button
+      type="button"
+      class="package-modal__close"
+      data-close-modal
+      aria-label="Tutup popup"
+    >
+      &times;
+    </button>
 
-          <!-- FAQ 3 -->
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Apakah source code diberikan?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>
-                Ya, seluruh source code proyek (HTML, CSS, JavaScript, dan aset visual yang digunakan) akan diserahkan kepada klien setelah proyek selesai, lengkap dengan panduan dasar cara menjalankan dan mengeditnya.
-              </p>
-            </div>
-          </div>
+    <div class="package-modal__header">
+      <span class="section-eyebrow eyebrow--peach">Ready Packages</span>
+      <h2 id="packageModalTitle">Pilih Paket Website</h2>
+      <p>Pilih paket yang paling sesuai dengan kebutuhan website Anda.</p>
+    </div>
 
-          <!-- FAQ 4 -->
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Apakah bisa request desain sendiri?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>
-                Sangat bisa. Kamu bebas mengirimkan referensi desain, palet warna, wireframe, atau file Figma jika sudah punya. Jika belum memiliki konsep desain, tim Siteasy akan membantu merancangkan tampilan yang sesuai dengan tema proyekmu.
-              </p>
-            </div>
-          </div>
+    <div class="package-modal__grid">
 
-          <!-- FAQ 5 -->
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Berapa lama proses pengerjaan?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>
-                Durasi pengerjaan bergantung pada jumlah halaman, tingkat detail desain, dan kelengkapan materi konten dari klien. Estimasi waktu yang jelas akan kami sampaikan pada tahap Planning sebelum proyek dimulai.
-              </p>
-            </div>
-          </div>
+      <!-- Basic -->
+      <article class="package-modal__card">
+        <span class="package-badge badge-soft--purple">Basic</span>
+        <h3>Basic</h3>
+        <p class="package-modal__desc">
+          Cocok untuk tugas, profil singkat, atau landing page sederhana.
+        </p>
+        <div class="package-modal__price"
+     data-local="Rp100.000"
+     data-deploy="Rp250.000">
+  Start from Rp100.000
+</div>
 
-          <!-- FAQ 6 -->
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Apakah tersedia layanan maintenance?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>
-                Layanan maintenance lanjutan tidak otomatis termasuk di dalam paket pembuatan awal. Namun, apabila di kemudian hari kamu membutuhkan pembaruan konten atau penyesuaian tambahan, kamu tetap bisa menghubungi kami untuk mendiskusikannya secara terpisah.
-              </p>
-            </div>
-          </div>
+        <ul>
+          <li>1 halaman website</li>
+          <li>Maksimal 5 bagian</li>
+          <li>Desain responsif</li>
+          <li>Basic UI dan CTA</li>
+          <li>1 kali revisi minor</li>
+          <li>Source code</li>
+        </ul>
 
-          <!-- FAQ 7 -->
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Apakah semua jenis website bisa dibuat?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>
-                Saat ini Siteasy berfokus pada pembuatan Landing Page, Informational Website, dan Simple Interactive Website. Untuk kebutuhan sistem kompleks seperti payment gateway, dashboard khusus, atau database berskala besar, kami akan meninjau brief terlebih dahulu untuk memastikan kelayakan ruang lingkupnya.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+        <button
+          type="button"
+          class="btn btn--primary btn--full package-select"
+          data-package="Basic"
+          data-price="250000"
+        >
+          Pilih Basic
+        </button>
+      </article>
+
+      <!-- Standard -->
+      <article class="package-modal__card">
+        <span class="package-badge badge-soft--blue">Standard</span>
+        <h3>Standard</h3>
+        <p class="package-modal__desc">
+          Untuk website bisnis, portofolio, atau kebutuhan yang lebih lengkap.
+        </p>
+        <div class="package-modal__price"
+     data-local="Rp350.000"
+     data-deploy="Rp500.000">
+  Start from Rp350.000
+</div>
+
+        <ul>
+          <li>Maksimal 4 halaman</li>
+          <li>Maksimal 5 bagian per halaman</li>
+          <li>Desain responsif</li>
+          <li>Interaksi JavaScript sederhana</li>
+          <li>Integrasi formulir sederhana</li>
+          <li>2 kali revisi minor</li>
+          <li>Source code</li>
+        </ul>
+
+        <button
+          type="button"
+          class="btn btn--primary btn--full package-select"
+          data-package="Standard"
+          data-price="500000"
+        >
+          Pilih Standard
+        </button>
+      </article>
+
+      <!-- Custom -->
+      <article class="package-modal__card">
+        <span class="package-badge badge-soft--mint">Custom</span>
+        <h3>Custom</h3>
+        <p class="package-modal__desc">
+          Untuk kebutuhan website dengan ruang lingkup dan fitur khusus.
+        </p>
+        <div class="package-modal__price">
+  Start from Rp5.000.000
+</div>
+
+        <ul>
+          <li>Ruang lingkup sesuai kebutuhan</li>
+          <li>Desain dan fitur khusus</li>
+          <li>Evaluasi teknis terlebih dahulu</li>
+          <li>Estimasi biaya berdasarkan proyek</li>
+        </ul>
+
+        <button
+          type="button"
+          class="btn btn--secondary btn--full package-select"
+          data-package="Custom"
+          data-price="5000000"
+        >
+          Konsultasi Custom
+        </button>
+      </article>
+
+    </div>
+
+<div class="package-modal__deployment">
+  <label for="packageDeployment">Metode pengerjaan</label>
+  <select id="packageDeployment">
+  <option value="Local Only">Local Only</option>
+  <option value="Deploy dengan Free Hosting">Deploy dengan Free Hosting</option>
+</select>
+</div>
+
+    <p class="package-modal__note">
+      Harga paket merupakan biaya jasa pembuatan website. Pilihan layanan
+      Local Only atau Deploy akan dikonfirmasi pada tahap berikutnya.
+    </p>
+  </div>
+</div>
 
     <!-- I. Contact Section -->
-    <section class="section contact" id="contact">
+    <section class="section contact" id="home-cta">
       <div class="container">
         <div class="contact-card reveal">
           <div class="contact-card__decor contact-card__decor--1" aria-hidden="true"></div>
@@ -633,23 +534,23 @@
 
           <div class="contact-card__content">
             <span class="contact-pill">Ready to Collaborate?</span>
-            <h2 class="contact-card__title">Let&rsquo;s Build Something Together.</h2>
+            <h2 class="contact-card__title">Let&rsquo;s Build Something Together!</h2>
             <p class="contact-card__subtitle">
-              Punya ide website untuk tugas kuliah, portofolio, atau proyek kreatifmu? Ceritakan singkat kebutuhanmu—kami siap bantu wujudkan dari nol sampai siap tayang.
+              Punya rencana membuat website? Ceritakan kebutuhanmu kepada kami. Mulai dari tugas kuliah, portofolio, hingga kebutuhan bisnis, mari diskusikan bersama.
             </p>
             <div class="contact-card__actions">
-              <a href="#" class="btn btn--whatsapp btn--lg" id="whatsappContactBtn" data-wa-intent="start">
+              <a href="#" class="btn btn--whatsapp btn--lg" id="whatsappContactBtn" data-wa-intent="general">
                 <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M12.031 2C6.508 2 2.023 6.485 2.023 12.008C2.023 13.772 2.484 15.494 3.36 17.012L2 22L7.115 20.658C8.583 21.458 10.289 21.881 12.031 21.881H12.035C17.557 21.881 22.043 17.396 22.043 11.873C22.043 9.204 21.004 6.695 19.117 4.808C17.23 2.921 14.701 2 12.031 2ZM17.878 16.299C17.633 16.988 16.453 17.618 15.887 17.702C15.377 17.778 14.732 17.81 14.022 17.584C13.591 17.447 13.039 17.265 12.333 16.96C9.362 15.677 7.422 12.686 7.274 12.489C7.126 12.292 6.067 10.885 6.067 9.431C6.067 7.977 6.83 7.263 7.101 6.967C7.372 6.671 7.692 6.597 7.889 6.597C8.086 6.597 8.283 6.599 8.455 6.607C8.637 6.616 8.881 6.538 9.121 7.115C9.367 7.707 9.958 9.161 10.032 9.309C10.106 9.457 10.155 9.629 10.056 9.826C9.958 10.023 9.908 10.146 9.761 10.319C9.613 10.491 9.45 10.704 9.318 10.836C9.17 10.984 9.016 11.145 9.188 11.441C9.36 11.737 9.953 12.704 10.831 13.487C11.96 14.494 12.912 14.806 13.208 14.954C13.504 15.102 13.676 15.077 13.849 14.88C14.022 14.683 14.588 14.017 14.785 13.721C14.982 13.425 15.179 13.475 15.45 13.573C15.721 13.672 17.174 14.387 17.47 14.535C17.766 14.683 17.963 14.757 18.037 14.88C18.111 15.003 18.111 15.61 17.878 16.299Z"/>
                 </svg>
                 Konsultasi via WhatsApp
               </a>
-              <a href="mailto:hello@Siteasy.com" class="btn btn--light btn--lg" id="emailContactBtn">
+              <a href="mailto:hellositeasy@gmail.com" class="btn btn--light btn--lg" id="emailContactBtn">
                 <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="2"/>
                   <path d="M3.5 7L12 13L20.5 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
-                <span id="emailDisplayText">hello@Siteasy.com</span>
+                <span id="emailDisplayText">hellositeasy@gmail.com</span>
               </a>
             </div>
           </div>
@@ -680,12 +581,12 @@
         <div class="footer__nav">
           <h3 class="footer__heading">Navigasi</h3>
           <ul class="footer__links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#packages">Packages</a></li>
-            <li><a href="#how-it-works">How It Works</a></li>
-            <li><a href="#faq">FAQ</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#packages">Pilih Website</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
 
@@ -696,7 +597,7 @@
               <a href="#" data-wa-intent="general" id="footerWaLink">WhatsApp Consultation</a>
             </li>
             <li>
-              <a href="mailto:hello@Siteasy.com" id="footerEmailLink">hello@Siteasy.com</a>
+              <a href="mailto:hellositeasy@gmail.com" id="footerEmailLink">hellositeasy@gmail.com</a>
             </li>
           </ul>
         </div>

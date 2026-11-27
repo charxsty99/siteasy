@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tentukan kebutuhan website Anda bersama Siteasy." />
+  <title>Buat Website Sendiri — Siteasy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob--purple"></div>
+    <div class="blob blob--peach"></div>
+    <div class="blob blob--mint"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+
+      <a href="index.html" class="brand" aria-label="Siteasy Beranda">
+        <img
+          src="./assets/siteasy-logo.png"
+          alt="Siteasy"
+          class="brand__image"
+        />
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#services" class="nav-link">Services</a></li>
+          <li><a href="index.html#packages" class="nav-link">Pilih Website</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-menu__mobile-cta">
+          <a href="index.html#home-cta" class="btn btn--primary btn--full">
+            Konsultasi
+          </a>
+        </div>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="index.html#home-cta" class="btn btn--primary navbar__cta">
+          Konsultasi
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page Heading -->
+    <section class="build-hero">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow eyebrow--peach">
+            Build Your Own Website
+          </span>
+
+          <h1 class="section-title">
+            Buat Website <span class="text-gradient">Sesuai Kebutuhan Anda.</span>
+          </h1>
+
+          <p class="section-subtitle">
+            Tentukan kebutuhan website Anda melalui formulir berikut.
+            Kami akan membantu memberikan perkiraan biaya sesuai pilihan Anda.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Build Form -->
+    <section class="build-section">
+      <div class="container">
+
+        <form id="buildWebsiteForm">
+
+          <!-- 01 Basic Needs -->
+          <div class="build-card" id="basicNeeds">
+
+            <div class="build-card__heading">
+              <span class="build-number">01</span>
+              <div>
+                <h2>Kebutuhan Dasar</h2>
+                <p>Mulai dengan menentukan jenis dan metode pengerjaan website.</p>
+              </div>
+            </div>
+
+            <div class="build-field">
+              <label for="websiteType">Jenis website</label>
+<select id="websiteType" name="websiteType" required>
+  <option value="">Pilih jenis website</option>
+  <option value="Tugas Kuliah / Proyek Mahasiswa">Tugas Kuliah / Proyek Mahasiswa</option>
+  <option value="Portofolio Pribadi">Portofolio Pribadi</option>
+  <option value="Website Event">Website Event</option>
+  <option value="Landing Page Promosi">Landing Page Promosi</option>
+  <option value="Portofolio Profesional">Portofolio Profesional</option>
+  <option value="Website Organisasi / Komunitas">Website Organisasi / Komunitas</option>
+  <option value="Company Profile UMKM">Company Profile UMKM</option>
+  <option value="Katalog Produk Statis">Katalog Produk Statis</option>
+</select>
+            </div>
+
+            <div class="build-field">
+              <label>Metode pengerjaan</label>
+  <div class="build-options">
+    <label class="build-option">
+      <input type="radio" name="deployment" value="Local Only" required />
+      <span>
+        <strong>Local Only</strong>
+        <small>Website dan source code tanpa proses deploy.</small>
+      </span>
+    </label>
+
+    <label class="build-option">
+      <input type="radio" name="deployment" value="Deploy dengan Free Hosting" />
+      <span>
+        <strong>Deploy dengan Free Hosting</strong>
+        <small>Website dipublikasikan menggunakan hosting gratis.</small>
+      </span>
+    </label>
+  </div>
+</div>
+
+<div class="build-field">
+  <label>Penggunaan email</label>
+
+  <div class="build-options">
+    <label class="build-option">
+      <input type="radio" name="emailOption" value="Email sendiri" required />
+      <span>
+        <strong>Menggunakan email sendiri</strong>
+        <small>Klien menyediakan alamat email sendiri.</small>
+      </span>
+    </label>
+
+    <label class="build-option">
+      <input type="radio" name="emailOption" value="Email buatan Siteasy" />
+      <span>
+        <strong>Menggunakan email buatan Siteasy</strong>
+        <small>Biaya pembuatan email Rp5.000.</small>
+      </span>
+    </label>
+  </div>
+</div>
+
+          </div>
+          <!-- Penutup 01 Basic Needs -->
+
+          <!-- 02 Website Structure -->
+          <div class="build-card" id="websiteStructure">
+
+            <div class="build-card__heading">
+              <span class="build-number">02</span>
+              <div>
+                <h2>Struktur Website</h2>
+                <p>Tentukan bentuk dan bagian website yang ingin dibuat.</p>
+              </div>
+            </div>
+
+            <div class="build-field">
+              <label>Struktur website</label>
+
+              <div class="build-options">
+                <label class="build-option">
+                  <input
+                    type="radio"
+                    name="structure"
+                    value="One Page"
+                    required
+                  />
+                  <span>
+                    <strong>One Page</strong>
+                    <small>Semua informasi ditampilkan dalam satu halaman.</small>
+                  </span>
+                </label>
+
+                <label class="build-option">
+                  <input
+                    type="radio"
+                    name="structure"
+                    value="Multi-Page"
+                  />
+                  <span>
+                    <strong>Multi-Page</strong>
+                    <small>Informasi dibagi menjadi beberapa halaman terpisah.</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="build-field">
+              <label for="pageCount">Jumlah halaman</label>
+
+              <select id="pageCount" name="pageCount" required>
+                <option value="">Pilih jumlah halaman</option>
+                <option value="1">1 halaman</option>
+                <option value="2">2 halaman</option>
+                <option value="3">3 halaman</option>
+                <option value="4">4 halaman</option>
+                <option value="5+">Lebih dari 4 halaman</option>
+              </select>
+            </div>
+
+            <div class="build-info">
+              <strong>Informasi:</strong>
+              Bagian Home, About, dan Contact merupakan bagian dasar
+              dari website Siteasy. Bagian tambahan seperti Services,
+              Products, Portfolio, Testimonials, FAQ, dan Gallery
+              dapat dikenakan biaya tambahan.
+            </div>
+
+            <div class="build-field">
+              <label>Bagian tambahan yang dibutuhkan</label>
+              <p class="build-helper">
+                Pilih bagian yang ingin ditambahkan ke website.
+              </p>
+
+              <div class="build-checkbox-grid">
+                <label><input type="checkbox" name="sections" value="Services" /> Services</label>
+                <label><input type="checkbox" name="sections" value="Products" /> Products</label>
+                <label><input type="checkbox" name="sections" value="Portfolio" /> Portfolio</label>
+                <label><input type="checkbox" name="sections" value="Testimonials" /> Testimonials</label>
+                <label><input type="checkbox" name="sections" value="FAQ" /> FAQ</label>
+                <label><input type="checkbox" name="sections" value="Gallery" /> Gallery</label>
+                <label><input type="checkbox" name="sections" value="Other" /> Lainnya</label>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- 03 Design and Content -->
+          <div class="build-card" id="designContent">
+
+            <div class="build-card__heading">
+              <span class="build-number">03</span>
+              <div>
+                <h2>Desain dan Konten</h2>
+                <p>Ceritakan kebutuhan visual dan materi website Anda.</p>
+              </div>
+            </div>
+
+            <div class="build-field">
+              <label>Apakah sudah memiliki referensi desain?</label>
+
+              <div class="build-options">
+                <label class="build-option">
+                  <input type="radio" name="designReference" value="Sudah memiliki referensi" required />
+                  <span>
+                    <strong>Sudah</strong>
+                    <small>Saya memiliki contoh atau referensi desain.</small>
+                  </span>
+                </label>
+
+                <label class="build-option">
+                  <input type="radio" name="designReference" value="Belum memiliki referensi" />
+                  <span>
+                    <strong>Belum</strong>
+                    <small>Saya membutuhkan bantuan menentukan desain.</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="build-field">
+              <label>Materi yang sudah dimiliki</label>
+
+              <div class="build-checkbox-grid">
+                <label><input type="checkbox" name="materials" value="Logo" /> Logo</label>
+                <label><input type="checkbox" name="materials" value="Foto atau gambar" /> Foto / Gambar</label>
+                <label><input type="checkbox" name="materials" value="Teks atau konten" /> Teks / Konten</label>
+                <label><input type="checkbox" name="materials" value="Belum memiliki materi" /> Belum memiliki materi</label>
+              </div>
+            </div>
+
+            <div class="build-field">
+              <label>Apakah membutuhkan bantuan desain dari Siteasy?</label>
+
+              <div class="build-options">
+                <label class="build-option">
+                  <input type="radio" name="designHelp" value="Ya" required />
+                  <span><strong>Ya</strong></span>
+                </label>
+
+                <label class="build-option">
+                  <input type="radio" name="designHelp" value="Tidak" />
+                  <span><strong>Tidak</strong></span>
+                </label>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- 04 Additional Features -->
+          <div class="build-card" id="additionalFeatures">
+
+            <div class="build-card__heading">
+              <span class="build-number">04</span>
+              <div>
+                <h2>Add Fitur</h2>
+                <p>Pilih apakah Anda membutuhkan fitur atau layanan tambahan.</p>
+              </div>
+            </div>
+
+            <div class="build-field">
+              <label>Apakah ada fitur atau layanan tambahan yang dibutuhkan?</label>
+
+              <div class="build-options">
+                <label class="build-option">
+                  <input type="radio" name="additional" value="Ya" required />
+                  <span>
+                    <strong>Ya, ada</strong>
+                    <small>Katalog fitur tambahan akan diberikan melalui WhatsApp.</small>
+                  </span>
+                </label>
+
+                <label class="build-option">
+                  <input type="radio" name="additional" value="Tidak" />
+                  <span>
+                    <strong>Tidak ada</strong>
+                    <small>Saya hanya membutuhkan kebutuhan utama website.</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- 05 Cost Estimate -->
+          <div class="build-card build-estimate" id="costEstimate">
+
+            <div class="build-card__heading">
+              <span class="build-number">05</span>
+              <div>
+                <h2>Perkiraan Biaya</h2>
+                <p>Periksa estimasi biaya berdasarkan kebutuhan website Anda.</p>
+              </div>
+            </div>
+
+            <div class="build-estimate__result">
+              <span>Perkiraan biaya pembuatan website</span>
+              <h3 id="estimatedPrice">Menunggu pilihan Anda</h3>
+              <p id="estimateNote">
+                Lengkapi formulir terlebih dahulu untuk melihat perkiraan biaya.
+              </p>
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn--primary btn--full"
+              id="sendBuildRequest"
+            >
+              Lanjut Konsultasi via WhatsApp
+            </button>
+
+            <p class="build-helper">
+              Estimasi awal akan dikonfirmasi kembali oleh tim Siteasy
+              berdasarkan ruang lingkup proyek.
+            </p>
+
+          </div>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <p>&copy; <span id="currentYear"></span> Siteasy. All rights reserved.</p>
+        <p class="footer__credit">Crafted with care for student builders &amp; digital creators.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

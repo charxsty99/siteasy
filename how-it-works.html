@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pelajari alur pengerjaan website di Siteasy, mulai dari konsultasi hingga source code dan handover." />
+  <title>How It Works — Siteasy</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob--purple"></div>
+    <div class="blob blob--peach"></div>
+    <div class="blob blob--mint"></div>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Pengumuman project baru">
+    <div class="container announcement-bar__inner">
+      <span class="announcement-badge">OPEN FOR PROJECTS</span>
+      <div class="announcement-marquee">
+        <div class="announcement-marquee__track">
+          <span>We're Open! Kami menerima project baru untuk tugas kuliah, portofolio, dan proyek kampus.</span>
+          <span aria-hidden="true">We're Open! Kami menerima project baru untuk tugas kuliah, portofolio, dan proyek kampus.</span>
+        </div>
+      </div>
+      <a href="index.html#contact" class="announcement-link" data-wa-intent="general">
+        Konsultasi sekarang <span aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand" aria-label="Siteasy Beranda">
+        <img src="./assets/siteasy-logo.png" alt="Siteasy" class="brand__image" />
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#services" class="nav-link">Services</a></li>
+          <li><a href="index.html#packages" class="nav-link">Packages</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-menu__mobile-cta">
+          <a href="#" class="btn btn--primary btn--full" data-wa-intent="start">
+            Start a Project
+          </a>
+        </div>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#" class="btn btn--primary navbar__cta" data-wa-intent="start">
+          Start a Project
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button"
+          aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- How It Works -->
+    <section class="section how-it-works" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow eyebrow--mint">How It Works</span>
+          <h1 class="section-title">Dari Ide, Sampai Website Siap Tayang</h1>
+          <p class="section-subtitle">
+            Kami kerjakan proyekmu melalui enam tahap. Mulai dari diskusi awal, proses pembuatan, sampai website dan source code diserahkan.
+        </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-card__number step-num--1">01</div>
+            <h3 class="step-card__title">Consultation</h3>
+            <p class="step-card__desc">Ceritakan website seperti apa yang kamu butuhkan, termasuk referensi dan deadline.</p>
+          </div>
+
+          <div class="step-card reveal reveal--delay">
+            <div class="step-card__number step-num--2">02</div>
+            <h3 class="step-card__title">Planning</h3>
+            <p class="step-card__desc">Scope pengerjaan, rincian fitur, estimasi biaya, dan timeline disepakati bersama sebelum proses dimulai.</p>
+          </div>
+
+          <div class="step-card reveal reveal--delay-2">
+            <div class="step-card__number step-num--3">03</div>
+            <h3 class="step-card__title">Design</h3>
+            <p class="step-card__desc">Kami susun tampilan website berdasarkan tema dan referensi yang kamu berikan.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-card__number step-num--4">04</div>
+            <h3 class="step-card__title">Development</h3>
+            <p class="step-card__desc">Proses pembuatan website dimulai sesuai desain dan fitur yang sudah disepakati.</p>
+          </div>
+
+          <div class="step-card reveal reveal--delay">
+            <div class="step-card__number step-num--5">05</div>
+            <h3 class="step-card__title">Testing</h3>
+            <p class="step-card__desc">Pengecekan tampilan, tombol, fungsi website, serta revisi sesuai kesepakatan awal.</p>
+          </div>
+
+          <div class="step-card reveal reveal--delay-2">
+            <div class="step-card__number step-num--6">06</div>
+            <h3 class="step-card__title">Handover</h3>
+            <p class="step-card__desc">Website dan seluruh source code diserahkan, lengkap dengan panduan dasar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Source Code & Handover -->
+    <section class="section handover" id="handover">
+      <div class="container">
+        <div class="handover-box reveal">
+          <div class="handover-box__content">
+            <span class="section-eyebrow eyebrow--lavender">Deliverables &amp; Transparency</span>
+            <h2 class="handover-box__title">Source Code &amp; Handover yang Jelas Sejak Awal</h2>
+            <p class="handover-box__desc">
+              Setelah website selesai, kamu akan menerima seluruh file project beserta panduan singkat untuk membuka dan menjalankannya secara lokal.
+            </p>
+            <div class="handover-notice">
+              <div class="handover-notice__icon" aria-hidden="true">&#9432;</div>
+              <p class="info-note">
+                <strong>Informasi Penting:</strong> Siteasy berfokus pada jasa pembuatan website hingga proses serah terima. Untuk saat ini, kami belum menyediakan layanan <strong>maintenance, perbaikan bug, maupun pembaruan website</strong> setelah serah terima. Seluruh proyek akan diserahkan kepada klien beserta source code untuk dikelola secara mandiri, mengingat keterbatasan kapasitas dan waktu operasional tim kami.
+              </p>
+            </div>
+          </div>
+
+          <div class="handover-box__cards">
+            <div class="deliverable-item">
+              <div class="deliverable-item__icon bg-soft-purple">&#128193;</div>
+              <div>
+                <h4>Full Project Files</h4>
+                <p>Struktur folder HTML, CSS, JavaScript, aset, serta informasi email proyek diserahkan secara terorganisir dan mudah dipelajari.</p>
+              </div>
+            </div>
+            <div class="deliverable-item">
+              <div class="deliverable-item__icon bg-soft-mint">&#128214;</div>
+              <div>
+                <h4>Panduan Penggunaan Dasar</h4>
+                <p>Dokumentasi singkat untuk membantu membuka dan menjalankan project secara lokal di perangkat Anda. Untuk proyek dengan layanan deployment, website akan dipublikasikan oleh Siteasy menggunakan platform hosting yang telah disepakati.</p>
+              </div>
+            </div>
+            <div class="deliverable-item">
+              <div class="deliverable-item__icon bg-soft-peach">&#127760;</div>
+              <div>
+                <h4>Siap Dipublikasikan</h4>
+                <p>Website dapat dipublikasikan melalui platform hosting yang sesuai dengan kebutuhan proyek.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="brand" aria-label="Siteasy Beranda">
+            <img src="./assets/siteasy-logo.png" alt="Siteasy" class="brand__image" />
+          </a>
+          <p class="footer__tagline">Your Idea, Our Website.</p>
+          <p class="footer__desc">
+            Partner kreatif pembuatan website modern dan responsif untuk mahasiswa, tugas proyek, dan portofolio digital.
+          </p>
+        </div>
+
+        <div class="footer__nav">
+          <h3 class="footer__heading">Navigasi</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#packages">Packages</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h3 class="footer__heading">Kontak</h3>
+          <ul class="footer__links">
+            <li><a href="#" data-wa-intent="general" id="footerWaLink">WhatsApp Consultation</a></li>
+            <li><a href="mailto:hello@Siteasy.com" id="footerEmailLink">hello@Siteasy.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="currentYear"></span> Siteasy. All rights reserved.</p>
+        <p class="footer__credit">Crafted with care for student builders &amp; digital creators.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

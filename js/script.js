@@ -14,13 +14,15 @@
  * Contoh Indonesia: 6281234567890
  */
 const Siteasy_CONFIG = {
-  whatsappNumber: '6281234567890', // <-- GANTI DENGAN NOMOR WHATSAPP AKTIF Siteasy
-  emailAddress: 'hello@Siteasy.com', // <-- GANTI DENGAN EMAIL AKTIF Siteasy
+  whatsappNumber: '6288983469112',
+  emailAddress: 'hellositeasy@gmail.com',
+
   messages: {
     start:
-      'Halo Siteasy! Saya tertarik untuk mulai membuat website. Boleh konsultasi mengenai kebutuhan proyek saya?',
+      'Halo, Siteasy! Saya tertarik untuk mulai membuat website. Boleh konsultasi mengenai kebutuhan proyek saya?',
+
     general:
-      'Halo Siteasy! Saya ingin bertanya mengenai ketersediaan slot dan layanan pembuatan website.'
+      'Halo, Siteasy! Saya ingin bertanya atau menyampaikan sesuatu. Apakah bisa dibantu?'
   }
 };
 
@@ -80,15 +82,13 @@ function initContactLinks() {
   }
 }
 
-/**
- * Mengatur navigasi mobile (hamburger menu) & efek scroll pada navbar
- */
 function initNavigation() {
   const navbar = document.getElementById('navbar');
   const navToggle = document.getElementById('navToggle');
   const navMenu = document.getElementById('navMenu');
   const navLinks = document.querySelectorAll('.nav-link');
 
+  // Hamburger menu
   if (navToggle && navMenu) {
     navToggle.addEventListener('click', () => {
       const isOpen = navMenu.classList.toggle('is-open');
@@ -96,7 +96,7 @@ function initNavigation() {
       navToggle.setAttribute('aria-expanded', String(isOpen));
     });
 
-    // Tutup menu saat link navigasi diklik di layar mobile
+    // Tutup menu setelah link diklik
     navLinks.forEach((link) => {
       link.addEventListener('click', () => {
         navMenu.classList.remove('is-open');
@@ -105,7 +105,7 @@ function initNavigation() {
       });
     });
 
-    // Tutup menu saat klik di luar area navbar
+    // Tutup menu saat klik di luar navbar
     document.addEventListener('click', (event) => {
       if (
         navMenu.classList.contains('is-open') &&
@@ -119,7 +119,7 @@ function initNavigation() {
     });
   }
 
-  // Efek bayangan navbar saat halaman di-scroll
+  // Efek navbar saat halaman di-scroll
   const handleScroll = () => {
     if (!navbar) return;
     navbar.classList.toggle('is-scrolled', window.scrollY > 16);
@@ -128,29 +128,23 @@ function initNavigation() {
   window.addEventListener('scroll', handleScroll, { passive: true });
   handleScroll();
 
-  // Active link indicator saat scroll melewati section
-  const sections = document.querySelectorAll('main section[id]');
-  if ('IntersectionObserver' in window && sections.length > 0) {
-    const sectionObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const activeId = entry.target.getAttribute('id');
-            navLinks.forEach((link) => {
-              const isMatch = link.getAttribute('href') === `#${activeId}`;
-              link.classList.toggle('is-active', isMatch);
-            });
-          }
-        });
-      },
-      {
-        rootMargin: '-35% 0px -55% 0px',
-        threshold: 0
-      }
-    );
+  // Active link berdasarkan halaman yang sedang dibuka
+  const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+  navLinks.forEach((link) => {
+    const href = link.getAttribute('href') || '';
+    const linkPage = href.split('#')[0];
+    const isHome = currentPage === '' || currentPage === 'index.html';
 
-    sections.forEach((section) => sectionObserver.observe(section));
-  }
+    let isActive = false;
+
+    if (isHome) {
+      isActive = href === 'index.html' || href === './';
+    } else {
+      isActive = linkPage === currentPage;
+    }
+
+    link.classList.toggle('is-active', isActive);
+  });
 }
 
 /**
@@ -240,3 +234,388 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollReveal();
   initDynamicYear();
 });
+
+
+// Package Selection Modal
+(() => {
+  const modal = document.getElementById('packagesModal');
+  const openButton = document.getElementById('openPackagesModal');
+
+  if (!modal || !openButton) return;
+
+  const closeButtons = modal.querySelectorAll('[data-close-modal]');
+  const packageButtons = modal.querySelectorAll('.package-select');
+  const deploymentSelect = document.getElementById('packageDeployment');
+  const priceElements = modal.querySelectorAll('.package-modal__price[data-local]');
+
+  function updatePrices() {
+    const isDeploy = deploymentSelect.value === 'Deploy dengan Free Hosting';
+
+    priceElements.forEach(price => {
+      const amount = isDeploy
+        ? price.dataset.deploy
+        : price.dataset.local;
+
+      price.textContent = `Start from ${amount}`;
+    });
+  }
+
+  function openModal() {
+    updatePrices();
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+  }
+
+  function closeModal() {
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+  }
+
+  openButton.addEventListener('click', openModal);
+
+  closeButtons.forEach(button => {
+    button.addEventListener('click', closeModal);
+  });
+
+  deploymentSelect.addEventListener('change', updatePrices);
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && modal.classList.contains('is-open')) {
+      closeModal();
+    }
+  });
+
+  packageButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const selectedPackage = button.dataset.package;
+      const deployment = deploymentSelect.value;
+
+      const message =
+        `Halo, Siteasy! Saya tertarik memilih paket ${selectedPackage}.` +
+        `\nMetode pengerjaan: ${deployment}.` +
+        `\nBoleh saya mendapatkan informasi lebih lanjut?`;
+
+      const whatsappURL =
+        `https://wa.me/6288983469112?text=${encodeURIComponent(message)}`;
+
+      window.open(whatsappURL, '_blank');
+    });
+  });
+})();
+
+
+/* ==========================================================================
+   Siteasy — Build Your Own Website Price Calculator
+   ========================================================================== */
+
+(() => {
+  const form = document.getElementById('buildWebsiteForm');
+  if (!form) return;
+
+  const priceDisplay = document.getElementById('estimatedPrice');
+  const noteDisplay = document.getElementById('estimateNote');
+  const pageCount = document.getElementById('pageCount');
+
+  // Harga dasar berdasarkan jenis website.
+  // Harga dasar sudah termasuk 1 halaman.
+  const BASE_PRICES = {
+    'tugas kuliah / proyek mahasiswa': 100000,
+    'portofolio pribadi': 150000,
+    'website event': 175000,
+    'landing page promosi': 250000,
+    'portofolio profesional': 350000,
+    'website organisasi / komunitas': 400000,
+    'company profile umkm': 500000,
+    'katalog produk statis': 500000
+  };
+
+  // Harga tambahan berdasarkan katalog Siteasy.
+  const EXTRA_PAGE_PRICE = 75000;
+  const SIMPLE_SECTION_PRICE = 25000;
+  const DESIGN_HELP_PRICE = 25000;
+  const DEPLOY_PRICE = 75000;
+  const SITEASY_EMAIL_PRICE = 5000;
+
+  const formatRupiah = amount =>
+    new Intl.NumberFormat('id-ID', {
+      style: 'currency',
+      currency: 'IDR',
+      maximumFractionDigits: 0
+    }).format(amount);
+
+  function getValue(name) {
+    return form.querySelector(`[name="${name}"]:checked`)?.value || '';
+  }
+
+  function getSelected(name) {
+    return [...form.querySelectorAll(`[name="${name}"]:checked`)]
+      .map(input => input.value);
+  }
+
+  function getBasePrice(type) {
+    const normalized = type.trim().toLowerCase();
+    return BASE_PRICES[normalized] ?? null;
+  }
+
+  function updateEstimate() {
+    const websiteType = document.getElementById('websiteType').value;
+    const structure = getValue('structure');
+    const deployment = getValue('deployment');
+    const designHelp = getValue('designHelp');
+    const additional = getValue('additional');
+    const emailOption = getValue('emailOption');
+    const sections = getSelected('sections');
+
+    if (!websiteType || !structure || !deployment || !emailOption || !pageCount.value) {
+      priceDisplay.textContent = 'Menunggu pilihan Anda';
+      noteDisplay.textContent =
+        'Lengkapi jenis website, metode pengerjaan, struktur, dan jumlah halaman untuk melihat estimasi.';
+      return null;
+    }
+
+    const basePrice = getBasePrice(websiteType);
+
+    if (basePrice === null) {
+      priceDisplay.textContent = 'Perlu konfirmasi harga';
+      noteDisplay.textContent =
+        'Jenis website belum dikenali. Silakan hubungi tim Siteasy melalui WhatsApp.';
+      return null;
+    }
+
+    const pages = pageCount.value;
+
+    if (structure === 'One Page' && pages !== '1') {
+      priceDisplay.textContent = 'Periksa jumlah halaman';
+      noteDisplay.textContent =
+        'Untuk struktur satu halaman, pilih jumlah 1 halaman.';
+      return null;
+    }
+
+    if (structure === 'Multi-Page' && pages === '1') {
+      priceDisplay.textContent = 'Periksa jumlah halaman';
+      noteDisplay.textContent =
+        'Untuk struktur beberapa halaman, pilih minimal 2 halaman.';
+      return null;
+    }
+
+    const isFivePlus = pages === '5+';
+    const pageNumber = isFivePlus ? 5 : Number(pages);
+
+    // Halaman pertama sudah termasuk harga dasar.
+    const extraPageCount = Math.max(0, pageNumber - 1);
+    const extraPageCost = extraPageCount * EXTRA_PAGE_PRICE;
+
+    // Setiap bagian tambahan dihitung sebagai bagian sederhana.
+    // Pilihan "Other" perlu ditinjau terlebih dahulu.
+    const paidSections = sections.filter(section => section !== 'Other');
+    const sectionCount = paidSections.length;
+    const sectionCost = sectionCount * SIMPLE_SECTION_PRICE;
+    const needsOtherReview = sections.includes('Other');
+
+    const designCost = designHelp === 'Ya'
+  ? DESIGN_HELP_PRICE
+  : 0;
+
+const deployCost = deployment === 'Deploy dengan Free Hosting'
+  ? DEPLOY_PRICE
+  : 0;
+
+const emailCost = emailOption === 'Email buatan Siteasy'
+  ? SITEASY_EMAIL_PRICE
+  : 0;
+
+const total =
+  basePrice +
+  extraPageCost +
+  sectionCost +
+  designCost +
+  deployCost +
+  emailCost;
+
+    const needsReview =
+      isFivePlus ||
+      needsOtherReview ||
+      additional === 'Ya';
+
+    priceDisplay.textContent = isFivePlus
+      ? `Mulai ${formatRupiah(total)}`
+      : formatRupiah(total);
+
+    // Rincian biaya yang ditampilkan pada halaman.
+    const breakdown = [
+      `Harga dasar website: ${formatRupiah(basePrice)} (termasuk 1 halaman)`
+    ];
+
+    if (extraPageCount > 0) {
+      breakdown.push(
+        `${extraPageCount} halaman tambahan: ${formatRupiah(extraPageCost)}`
+      );
+    }
+
+    if (sectionCount > 0) {
+      breakdown.push(
+        `${sectionCount} bagian tambahan: ${formatRupiah(sectionCost)}`
+      );
+    }
+
+   if (designCost > 0) {
+  breakdown.push(
+    `Bantuan desain Siteasy: ${formatRupiah(designCost)}`
+  );
+}
+ breakdown.push(
+  `Layanan deploy: ${formatRupiah(deployCost)}`
+);
+
+breakdown.push(
+  `Email (${emailOption}): ${formatRupiah(emailCost)}`
+);
+
+    if (additional === 'Ya') {
+      breakdown.push('Add Fitur: belum dihitung, menunggu konsultasi melalui WhatsApp');
+    }
+
+    if (needsOtherReview) {
+      breakdown.push('Bagian khusus: perlu ditinjau oleh tim Siteasy');
+    }
+
+    breakdown.push(
+      `Total estimasi sementara: ${formatRupiah(total)}`
+    );
+
+    noteDisplay.innerHTML = breakdown
+      .map(item => `<div>${item}</div>`)
+      .join('');
+
+    if (needsReview) {
+      noteDisplay.innerHTML +=
+        '<div style="margin-top:8px;">Catatan: Harga akhir dapat berubah setelah kebutuhan tambahan ditinjau oleh tim Siteasy.</div>';
+    }
+
+    return {
+      websiteType,
+      basePrice,
+      extraPageCount,
+      extraPageCost,
+      sectionCount,
+      sectionCost,
+      sections,
+      designHelp,
+      designCost,
+      deployCost,
+      emailOption,
+      emailCost,
+      additional,
+      total,
+      needsReview,
+      isFivePlus
+    };
+  }
+
+  function updatePageOptions() {
+    const structure = getValue('structure');
+    const onePage = structure === 'One Page';
+
+    [...pageCount.options].forEach(option => {
+      if (option.value === '1') {
+        option.disabled = !onePage;
+      }
+
+      if (['2', '3', '4', '5+'].includes(option.value)) {
+        option.disabled = onePage;
+      }
+    });
+
+    if (onePage) {
+      pageCount.value = '1';
+    } else if (pageCount.value === '1') {
+      pageCount.value = '';
+    }
+
+    updateEstimate();
+  }
+
+  form.addEventListener('change', event => {
+    if (event.target.name === 'structure') {
+      updatePageOptions();
+    } else {
+      updateEstimate();
+    }
+  });
+
+  pageCount.addEventListener('change', updateEstimate);
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+
+    if (!form.reportValidity()) return;
+
+    const estimate = updateEstimate();
+    if (!estimate) return;
+
+    const materials = getSelected('materials');
+    const designReference = getValue('designReference');
+
+    const priceDetails = [
+  `Harga dasar website: ${formatRupiah(estimate.basePrice)} (termasuk 1 halaman)`,
+  `Halaman tambahan (${estimate.extraPageCount}): ${formatRupiah(estimate.extraPageCost)}`,
+  `Bagian tambahan (${estimate.sectionCount}): ${formatRupiah(estimate.sectionCost)}`,
+  `Bantuan desain: ${formatRupiah(estimate.designCost)}`,
+  `Layanan deploy: ${formatRupiah(estimate.deployCost)}`
+  `Email (${estimate.emailOption}): ${formatRupiah(estimate.emailCost)}`
+];
+
+    if (estimate.additional === 'Ya') {
+      priceDetails.push(
+        'Add Fitur: belum dihitung, menunggu konsultasi melalui WhatsApp'
+      );
+    }
+
+    if (estimate.isFivePlus) {
+      priceDetails.push(
+        'Catatan: Kebutuhan 5 halaman atau lebih perlu evaluasi tim.'
+      );
+    }
+
+    if (estimate.needsReview && !estimate.isFivePlus) {
+      priceDetails.push(
+        'Catatan: Kebutuhan tambahan perlu ditinjau kembali oleh tim Siteasy.'
+      );
+    }
+
+    priceDetails.push(
+      `TOTAL ESTIMASI SEMENTARA: ${formatRupiah(estimate.total)}`
+    );
+
+    const message = [
+      'Halo, Siteasy! Saya ingin membuat website sendiri.',
+      '',
+      'KEBUTUHAN WEBSITE',
+      `Jenis website: ${estimate.websiteType}`,
+      `Penggunaan email: ${estimate.emailOption}`,
+      `Struktur: ${getValue('structure')}`,
+      `Jumlah halaman: ${pageCount.value}`,
+      `Bagian tambahan: ${estimate.sections.join(', ') || 'Tidak ada'}`,
+      '',
+      'DESAIN DAN KONTEN',
+      `Referensi desain: ${designReference || 'Belum dipilih'}`,
+      `Materi yang dimiliki: ${materials.join(', ') || 'Belum dipilih'}`,
+      `Bantuan desain Siteasy: ${estimate.designHelp || 'Belum dipilih'}`,
+      `Add Fitur: ${estimate.additional || 'Belum dipilih'}`,
+      '',
+      'RINCIAN PERKIRAAN BIAYA',
+      ...priceDetails,
+      '',
+      'Mohon informasi lebih lanjut mengenai kebutuhan website saya. Terima kasih!'
+    ].join('\n');
+
+    const whatsappURL =
+      `https://wa.me/6288983469112?text=${encodeURIComponent(message)}`;
+
+    window.open(whatsappURL, '_blank');
+  });
+
+  updateEstimate();
+})();

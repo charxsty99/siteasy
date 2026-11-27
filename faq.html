@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Temukan jawaban seputar layanan, proses pengerjaan, dan website dari Siteasy." />
+  <title>FAQ — Siteasy</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob--purple"></div>
+    <div class="blob blob--peach"></div>
+    <div class="blob blob--mint"></div>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Pengumuman project baru">
+    <div class="container announcement-bar__inner">
+      <span class="announcement-badge">OPEN FOR PROJECTS</span>
+      <div class="announcement-marquee">
+        <div class="announcement-marquee__track">
+          <span>We're Open! Kami menerima project baru untuk tugas kuliah, portofolio, dan proyek kampus.</span>
+          <span aria-hidden="true">We're Open! Kami menerima project baru untuk tugas kuliah, portofolio, dan proyek kampus.</span>
+        </div>
+      </div>
+      <a href="index.html#contact" class="announcement-link" data-wa-intent="general">
+        Konsultasi sekarang <span aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand" aria-label="Siteasy Beranda">
+        <img src="./assets/siteasy-logo.png" alt="Siteasy" class="brand__image" />
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#services" class="nav-link">Services</a></li>
+          <li><a href="index.html#packages" class="nav-link">Packages</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-menu__mobile-cta">
+          <a href="#" class="btn btn--primary btn--full" data-wa-intent="start">
+            Start a Project
+          </a>
+        </div>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#" class="btn btn--primary navbar__cta" data-wa-intent="start">
+          Start a Project
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button"
+          aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+           <span class="section-eyebrow eyebrow--peach faq-eyebrow">FAQ</span>
+          <h1 class="section-title">Ada yang Ingin Kamu Tanyakan?</h1>
+          <p class="section-subtitle">
+            Beberapa hal yang mungkin ingin kamu ketahui sebelum memulai project bersama Siteasy.
+          </p>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+
+          <!-- FAQ 1 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Apakah Siteasy melayani mahasiswa?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Tentu! Siteasy saat ini berfokus membantu mahasiswa membuat website untuk tugas kuliah, proyek kelompok, portofolio, dan kegiatan kampus.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Apakah website bisa diakses secara online?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Bisa. Website yang sudah selesai dapat dipublikasikan melalui layanan hosting sehingga kamu bisa membagikan link-nya atau menggunakannya saat presentasi.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Apakah source code diberikan?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Ya! Seluruh file project, termasuk HTML, CSS, JavaScript, dan aset yang digunakan, akan diserahkan setelah website selesai. Kamu juga akan mendapatkan panduan dasar untuk menggunakannya.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Apakah bisa request desain sendiri?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Bisa banget. Kamu boleh kirim referensi dari Pinterest, Figma, website lain, atau desain buatan sendiri. Belum punya referensi? Kita bisa diskusikan konsepnya bersama.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Berapa lama proses pengerjaan?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Tergantung jumlah halaman, fitur, dan tingkat detail desain yang dibutuhkan. Kami akan membahas estimasi waktu terlebih dahulu sebelum pengerjaan dimulai.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Apakah tersedia layanan maintenance?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Maintenance tidak otomatis termasuk dalam paket awal. Namun, kalau kamu membutuhkan pembaruan atau penambahan fitur setelah website selesai, kita bisa membicarakannya secara terpisah.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 7 -->
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Jenis website apa saja yang bisa dibuat?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Siteasy melayani Landing Page, Informational Website, dan Simple Interactive Website. Untuk fitur yang lebih kompleks seperti payment gateway atau sistem database, kita perlu diskusikan kebutuhannya terlebih dahulu.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="brand" aria-label="Siteasy Beranda">
+            <img src="./assets/siteasy-logo.png" alt="Siteasy" class="brand__image" />
+          </a>
+          <p class="footer__tagline">Your Idea, Our Website.</p>
+          <p class="footer__desc">
+            Partner kreatif pembuatan website modern dan responsif untuk mahasiswa, tugas proyek, dan portofolio digital.
+          </p>
+        </div>
+
+        <div class="footer__nav">
+          <h3 class="footer__heading">Navigasi</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#packages">Packages</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h3 class="footer__heading">Kontak</h3>
+          <ul class="footer__links">
+            <li><a href="#" data-wa-intent="general" id="footerWaLink">WhatsApp Consultation</a></li>
+            <li><a href="mailto:hello@Siteasy.com" id="footerEmailLink">hello@Siteasy.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="currentYear"></span> Siteasy. All rights reserved.</p>
+        <p class="footer__credit">Crafted with care for student builders &amp; digital creators.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
