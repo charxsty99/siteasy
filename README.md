@@ -43,7 +43,7 @@ Seluruh konfigurasi kontak dipusatkan di satu tempat agar mudah diubah tanpa per
    ```javascript
    const Siteasy_CONFIG = {
      whatsappNumber: '6281234567890', // <-- GANTI DENGAN NOMOR WHATSAPP AKTIF Siteasy
-     emailAddress: 'hello@Siteasy.com', // <-- GANTI DENGAN EMAIL AKTIF Siteasy
+     emailAddress: 'hellositeasy@gmail.com', // <-- GANTI DENGAN EMAIL AKTIF Siteasy
      messages: {
        start: 'Halo Siteasy! Saya tertarik untuk mulai membuat website...',
        general: 'Halo Siteasy! Saya ingin bertanya mengenai ketersediaan slot...'
@@ -51,7 +51,7 @@ Seluruh konfigurasi kontak dipusatkan di satu tempat agar mudah diubah tanpa per
    };
    ```
 3. Ganti `'6281234567890'` dengan nomor WhatsApp tujuan (gunakan kode negara `62` tanpa tanda `+` atau spasi).
-4. Ganti `'hello@Siteasy.com'` dengan email resmi Siteasy.
+4. Ganti `'hellositeasy@gmail.com'` dengan email resmi Siteasy.
 5. Simpan file (`Ctrl + S` / `Cmd + S`). Seluruh tombol konsultasi WhatsApp, tombol pemilihan paket, dan tautan email di halaman akan otomatis diperbarui.
 
 ---
