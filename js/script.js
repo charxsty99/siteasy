@@ -246,27 +246,46 @@ document.addEventListener('DOMContentLoaded', () => {
   const closeButtons = modal.querySelectorAll('[data-close-modal]');
   const packageButtons = modal.querySelectorAll('.package-select');
   const deploymentSelect = document.getElementById('packageDeployment');
+  const paidDomainOptions = document.getElementById('paidDomainOptions');
+const packageDomainName = document.getElementById('packageDomainName');
+
+function updateDomainOptions() {
+  const isPaidDomain =
+    deploymentSelect.value === 'Deploy dengan Domain Berbayar';
+
+  paidDomainOptions.hidden = !isPaidDomain;
+
+  if (!isPaidDomain) {
+    packageDomainName.value = '';
+  }
+}
   const priceElements = modal.querySelectorAll('.package-modal__price[data-local]');
 
-  function updatePrices() {
-    const isDeploy = deploymentSelect.value === 'Deploy dengan Free Hosting';
+ function updatePrices() {
+  const deployment = deploymentSelect.value;
 
-    priceElements.forEach(price => {
-      const amount = isDeploy
-        ? price.dataset.deploy
-        : price.dataset.local;
+  priceElements.forEach(price => {
+    if (deployment === 'Deploy dengan Domain Berbayar') {
+      price.textContent = 'Harga menyesuaikan domain';
+      return;
+    }
 
-      price.textContent = `Start from ${amount}`;
-    });
-  }
+    const amount = deployment === 'Deploy dengan Free Hosting'
+      ? price.dataset.deploy
+      : price.dataset.local;
 
-  function openModal() {
-    updatePrices();
-    modal.classList.add('is-open');
-    modal.setAttribute('aria-hidden', 'false');
-    document.body.classList.add('modal-open');
-  }
+    price.textContent = `Start from ${amount}`;
+  });
+}
 
+function openModal() {
+  updatePrices();
+  updateDomainOptions();
+
+  modal.classList.add('is-open');
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('modal-open');
+}
   function closeModal() {
     modal.classList.remove('is-open');
     modal.setAttribute('aria-hidden', 'true');
@@ -279,23 +298,29 @@ document.addEventListener('DOMContentLoaded', () => {
     button.addEventListener('click', closeModal);
   });
 
-  deploymentSelect.addEventListener('change', updatePrices);
-
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && modal.classList.contains('is-open')) {
-      closeModal();
-    }
-  });
+ deploymentSelect.addEventListener('change', () => {
+  updatePrices();
+  updateDomainOptions();
+});
 
   packageButtons.forEach(button => {
     button.addEventListener('click', () => {
       const selectedPackage = button.dataset.package;
       const deployment = deploymentSelect.value;
+      const domainName =
+  deployment === 'Deploy dengan Domain Berbayar'
+    ? packageDomainName.value.trim()
+    : '';
 
-      const message =
-        `Halo, Siteasy! Saya tertarik memilih paket ${selectedPackage}.` +
-        `\nMetode pengerjaan: ${deployment}.` +
-        `\nBoleh saya mendapatkan informasi lebih lanjut?`;
+const domainDetails =
+  deployment === 'Deploy dengan Domain Berbayar'
+    ? `\nDomain yang diinginkan: ${domainName || 'Belum ditentukan'}`
+    : '';
+const message =
+  `Halo, Siteasy! Saya tertarik memilih paket ${selectedPackage}.` +
+  `\nMetode pengerjaan: ${deployment}.` +
+  domainDetails +
+  `\nBoleh saya mendapatkan informasi lebih lanjut?`;
 
       const whatsappURL =
         `https://wa.me/6288983469112?text=${encodeURIComponent(message)}`;
@@ -563,7 +588,7 @@ breakdown.push(
   `Halaman tambahan (${estimate.extraPageCount}): ${formatRupiah(estimate.extraPageCost)}`,
   `Bagian tambahan (${estimate.sectionCount}): ${formatRupiah(estimate.sectionCost)}`,
   `Bantuan desain: ${formatRupiah(estimate.designCost)}`,
-  `Layanan deploy: ${formatRupiah(estimate.deployCost)}`
+  `Layanan deploy: ${formatRupiah(estimate.deployCost)}`,
   `Email (${estimate.emailOption}): ${formatRupiah(estimate.emailCost)}`
 ];
 

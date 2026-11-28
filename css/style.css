@@ -274,14 +274,6 @@ img, svg {
   gap: 16px;
 }
 
-.announcement-badge {
-  flex-shrink: 0;
-  font-size: 0.68rem;
-  font-weight: 800;
-  letter-spacing: 0.07em;
-  white-space: nowrap;
-}
-
 .announcement-marquee {
   flex: 1;
   min-width: 0;
@@ -306,12 +298,29 @@ img, svg {
 .announcement-marquee__track {
   display: flex;
   width: max-content;
-  animation: announcement-scroll 24s linear infinite;
+  animation: announcement-scroll 45s linear infinite;
 }
 
-.announcement-marquee__track span {
+.announcement-marquee__content {
+  display: flex;
+  align-items: center;
   flex-shrink: 0;
-  padding-right: 64px;
+  gap: 16px;
+  padding-right: 100px;
+}
+
+.announcement-badge {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.announcement-marquee__content > span:not(.announcement-badge) {
   font-weight: 500;
 }
 
@@ -350,17 +359,18 @@ img, svg {
     gap: 10px;
   }
 
-  .announcement-badge {
-    font-size: 0.6rem;
-  }
-
   .announcement-marquee {
     font-size: 0.7rem;
   }
 
-  .announcement-marquee__track span {
-    padding-right: 40px;
+  .announcement-marquee__content {
+    gap: 10px;
+    padding-right: 70px;
   }
+
+ .announcement-badge {
+  font-size: 0.68rem;
+}
 
   .announcement-link {
     font-size: 0.68rem;
@@ -3047,4 +3057,219 @@ body.modal-open {
 .faq-eyebrow {
   background: #fce7f3;
   color: #be185d;
+}
+/* ==========================================================================
+   SITEASY — Compact Responsive Layout
+   ========================================================================== */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .section {
+    padding: 64px 0;
+  }
+
+  .section-header {
+    margin-bottom: 36px;
+  }
+
+  .services__grid,
+  .packages__grid {
+    gap: 18px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  /* Lebih hemat ruang di sisi layar */
+  .container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .section {
+    padding: 48px 0;
+  }
+
+  .section-header {
+    margin-bottom: 28px;
+  }
+
+  .section-title {
+    font-size: 1.7rem;
+    margin-bottom: 10px;
+  }
+
+  .section-subtitle {
+    font-size: 0.9rem;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 36px 0 48px;
+  }
+
+  .hero__title {
+    font-size: clamp(2rem, 8vw, 2.6rem);
+    margin-bottom: 14px;
+  }
+
+  .hero__subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 22px;
+  }
+
+  .hero__cta-group {
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+
+  .hero__highlights {
+    gap: 12px;
+  }
+
+  /* Service cards */
+  .service-card {
+    padding: 24px 22px;
+  }
+
+  .service-card__icon-wrap {
+    width: 46px;
+    height: 46px;
+    margin-bottom: 14px;
+  }
+
+  .service-card__title {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+  }
+
+  .service-card__desc {
+    font-size: 0.88rem;
+    margin-bottom: 14px;
+  }
+
+  /* Package cards */
+  .package-card {
+    padding: 26px 22px;
+  }
+
+  .package-card__features {
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  /* Steps: tetap dua kolom */
+  .steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .step-card {
+    padding: 20px 16px;
+  }
+
+  .step-card__number {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 12px;
+  }
+
+  .step-card__title {
+    font-size: 1rem;
+  }
+
+  .step-card__desc {
+    font-size: 0.82rem;
+  }
+
+  /* Handover */
+  .handover-box {
+    padding: 24px 18px;
+    gap: 22px;
+  }
+
+  .deliverable-item {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  /* FAQ */
+  .faq-question {
+    padding: 16px;
+    font-size: 0.92rem;
+  }
+
+  .faq-answer {
+    padding: 0 16px 18px;
+    font-size: 0.88rem;
+  }
+
+  /* Contact */
+  .contact {
+    padding-top: 24px;
+    padding-bottom: 56px;
+  }
+
+  .contact-card {
+    padding: 36px 20px;
+  }
+
+  .contact-card__title {
+    font-size: 1.8rem;
+  }
+
+  .contact-card__subtitle {
+    font-size: 0.92rem;
+    margin-bottom: 24px;
+  }
+
+  /* Footer: dua kolom */
+  .footer {
+    padding: 42px 0 24px;
+  }
+
+  .footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+    padding-bottom: 28px;
+  }
+
+  .footer__grid > :first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* HP yang cukup lebar: pertahankan dua kolom */
+@media (min-width: 430px) and (max-width: 700px) {
+  .website-choice__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .website-choice-card {
+    padding: 22px 16px;
+  }
+
+  .website-choice-card__title {
+    font-size: 1.15rem;
+  }
+
+  .website-choice-card__desc {
+    font-size: 0.82rem;
+  }
+
+  .website-choice-card .package-card__features li {
+    font-size: 0.8rem;
+  }
+
+  .website-choice-card .btn {
+    white-space: normal;
+    padding: 10px 12px;
+    font-size: 0.8rem;
+  }
+
+  .build-options,
+  .build-checkbox-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }

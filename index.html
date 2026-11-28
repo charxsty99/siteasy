@@ -21,30 +21,48 @@
     <div class="blob blob--mint"></div>
   </div>
 
- 
-  <!-- A. Announcement Bar -->
-  <div class="announcement-bar" role="region" aria-label="Pengumuman project baru">
-    <div class="container announcement-bar__inner">
+<!-- A. Announcement Bar -->
+<div
+  class="announcement-bar"
+  id="announcementBar"
+  data-status="open"
+  role="region"
+  aria-label="Pengumuman project baru"
+>
+  <div class="container announcement-bar__inner">
 
-      <span class="announcement-badge">OPEN FOR PROJECTS</span>
+    <span class="announcement-badge" id="announcementBadge">
+      We're Open!
+</span>
 
-      <div class="announcement-marquee">
-        <div class="announcement-marquee__track">
-          <span>
-            We're Open! Kami menerima project baru untuk tugas kuliah, portofolio, dan proyek kampus.
-          </span>
-          <span aria-hidden="true">
-           We're Open! Kami menerima project baru untuk tugas kuliah, portofolio, dan proyek kampus.
-          </span>
-        </div>
+    <div class="announcement-marquee">
+      <div class="announcement-marquee__track" aria-label="Pengumuman Siteasy">
+
+        <span id="announcementMessage">
+          ✦ BATCH 01 · 6 SLOT TERSEDIA ✦ 4 PELANGGAN PERTAMA DISKON 20%
+          ✦ PENGERJAAN BERDASARKAN ANTREAN DAN KETERSEDIAAN TIM
+          ✦ MINGGU LIBUR OPERASIONAL
+        </span>
+
+        <span aria-hidden="true">
+          ✦ BATCH 01 · 6 SLOT TERSEDIA ✦ 4 PELANGGAN PERTAMA DISKON 20%
+          ✦ PENGERJAAN BERDASARKAN ANTREAN DAN KETERSEDIAAN TIM
+          ✦ MINGGU LIBUR OPERASIONAL
+        </span>
+
       </div>
-
-      <a href="#home-cta" class="announcement-link">
-        Konsultasi sekarang <span aria-hidden="true">&rarr;</span>
-      </a>
-
     </div>
+
+    <a
+      href="#home-cta"
+      class="announcement-link"
+      id="announcementLink"
+    >
+      Konsultasi sekarang <span aria-hidden="true">&rarr;</span>
+    </a>
+
   </div>
+</div>
 
   <!-- B. Navbar -->
   <header class="navbar" id="navbar">
@@ -375,14 +393,19 @@
       </article>
 
     </div>
-
-    <p class="packages__disclaimer reveal">
-      <strong class="warning-title">Perlu Diketahui:</strong>
-      Siteasy menyediakan jasa pembuatan website hingga proses serah terima.
-      Setelah serah terima, <strong>layanan maintenance, perbaikan bug, dan pembaruan website tidak tersedia</strong>.
-      Website beserta source code akan diserahkan kepada klien untuk
-      <strong>dikelola secara mandiri</strong>.
-    </p>
+    
+<p class="packages__disclaimer reveal">
+  <span class="warning-icon">!</span>
+  <strong>Perlu Diketahui:</strong>
+  Siteasy menyediakan layanan pembuatan website hingga proses serah terima.
+  Setiap proyek mendapatkan <strong>garansi perbaikan bug selama 14 hari</strong>
+  sejak serah terima untuk kendala teknis yang berasal dari pengerjaan Siteasy
+  dan sesuai dengan kesepakatan proyek.
+  Setelah masa garansi berakhir, <strong>layanan maintenance, pembaruan,
+  dan perbaikan website tidak tersedia</strong>.
+  Website beserta source code akan diserahkan kepada pelanggan untuk
+  <strong>dikelola secara mandiri</strong>.
+</p>
 
   </div>
 </section>
@@ -413,110 +436,148 @@
       <p>Pilih paket yang paling sesuai dengan kebutuhan website Anda.</p>
     </div>
 
-    <div class="package-modal__grid">
+<div class="package-modal__grid">
 
-      <!-- Basic -->
-      <article class="package-modal__card">
-        <span class="package-badge badge-soft--purple">Basic</span>
-        <h3>Basic</h3>
-        <p class="package-modal__desc">
-          Cocok untuk tugas, profil singkat, atau landing page sederhana.
-        </p>
-        <div class="package-modal__price"
-     data-local="Rp100.000"
-     data-deploy="Rp250.000">
-  Start from Rp100.000
-</div>
+  <!-- Basic -->
+  <article class="package-modal__card">
+    <span class="package-badge badge-soft--purple">Basic</span>
+    <h3>Basic</h3>
+    <p class="package-modal__desc">
+      Cocok untuk tugas kuliah, profil sederhana, atau portofolio satu halaman.
+    </p>
 
-        <ul>
-          <li>1 halaman website</li>
-          <li>Maksimal 5 bagian</li>
-          <li>Desain responsif</li>
-          <li>Basic UI dan CTA</li>
-          <li>1 kali revisi minor</li>
-          <li>Source code</li>
-        </ul>
-
-        <button
-          type="button"
-          class="btn btn--primary btn--full package-select"
-          data-package="Basic"
-          data-price="250000"
-        >
-          Pilih Basic
-        </button>
-      </article>
-
-      <!-- Standard -->
-      <article class="package-modal__card">
-        <span class="package-badge badge-soft--blue">Standard</span>
-        <h3>Standard</h3>
-        <p class="package-modal__desc">
-          Untuk website bisnis, portofolio, atau kebutuhan yang lebih lengkap.
-        </p>
-        <div class="package-modal__price"
-     data-local="Rp350.000"
-     data-deploy="Rp500.000">
-  Start from Rp350.000
-</div>
-
-        <ul>
-          <li>Maksimal 4 halaman</li>
-          <li>Maksimal 5 bagian per halaman</li>
-          <li>Desain responsif</li>
-          <li>Interaksi JavaScript sederhana</li>
-          <li>Integrasi formulir sederhana</li>
-          <li>2 kali revisi minor</li>
-          <li>Source code</li>
-        </ul>
-
-        <button
-          type="button"
-          class="btn btn--primary btn--full package-select"
-          data-package="Standard"
-          data-price="500000"
-        >
-          Pilih Standard
-        </button>
-      </article>
-
-      <!-- Custom -->
-      <article class="package-modal__card">
-        <span class="package-badge badge-soft--mint">Custom</span>
-        <h3>Custom</h3>
-        <p class="package-modal__desc">
-          Untuk kebutuhan website dengan ruang lingkup dan fitur khusus.
-        </p>
-        <div class="package-modal__price">
-  Start from Rp5.000.000
-</div>
-
-        <ul>
-          <li>Ruang lingkup sesuai kebutuhan</li>
-          <li>Desain dan fitur khusus</li>
-          <li>Evaluasi teknis terlebih dahulu</li>
-          <li>Estimasi biaya berdasarkan proyek</li>
-        </ul>
-
-        <button
-          type="button"
-          class="btn btn--secondary btn--full package-select"
-          data-package="Custom"
-          data-price="5000000"
-        >
-          Konsultasi Custom
-        </button>
-      </article>
-
+    <div class="package-modal__price"
+         data-local="Rp130.000"
+         data-deploy="Rp205.000">
+      Rp130.000
     </div>
+
+    <ul>
+      <li>1 halaman website (single-page)</li>
+      <li>Home, About, dan Contact</li>
+      <li>1 menu tambahan bebas pilih</li>
+      <li>Tampilan responsif dasar</li>
+      <li>Desain disiapkan oleh pelanggan</li>
+      <li>Maksimal 2 kali revisi</li>
+      <li>Source code website</li>
+    </ul>
+
+    <button
+      type="button"
+      class="btn btn--primary btn--full package-select"
+      data-package="Basic"
+      data-price="130000"
+    >
+      Pilih Basic
+    </button>
+  </article>
+
+  <!-- Standard -->
+  <article class="package-modal__card">
+    <span class="package-badge badge-soft--blue">Standard</span>
+    <h3>Standard</h3>
+    <p class="package-modal__desc">
+      Untuk website organisasi, bisnis, atau portofolio dengan struktur lebih lengkap.
+    </p>
+
+    <div class="package-modal__price"
+         data-local="Rp430.000"
+         data-deploy="Rp505.000">
+      Rp430.000
+    </div>
+
+    <ul>
+      <li>Maksimal 3 halaman website</li>
+      <li>Home, About, dan Contact</li>
+      <li>3 menu tambahan bebas pilih</li>
+      <li>Tampilan responsif dengan desain lebih dikembangkan</li>
+      <li>1 akun email bisnis Gmail gratis dari Siteasy</li>
+      <li>Maksimal 3 kali revisi</li>
+      <li>Source code website</li>
+    </ul>
+
+    <button
+      type="button"
+      class="btn btn--primary btn--full package-select"
+      data-package="Standard"
+      data-price="430000"
+    >
+      Pilih Standard
+    </button>
+  </article>
+
+  <!-- Custom -->
+  <article class="package-modal__card">
+    <span class="package-badge badge-soft--mint">Custom</span>
+    <h3>Custom</h3>
+    <p class="package-modal__desc">
+      Untuk kebutuhan website dengan ruang lingkup, desain, dan fitur khusus.
+    </p>
+
+    <div class="package-modal__price">
+      Mulai Rp5.000.000
+    </div>
+
+    <ul>
+      <li>Ruang lingkup sesuai kebutuhan proyek</li>
+      <li>Desain dan fitur khusus</li>
+      <li>Evaluasi kelayakan teknis terlebih dahulu</li>
+      <li>Estimasi biaya berdasarkan kebutuhan</li>
+    </ul>
+
+    <button
+      type="button"
+      class="btn btn--secondary btn--full package-select"
+      data-package="Custom"
+      data-price="5000000"
+    >
+      Konsultasi Custom
+    </button>
+  </article>
+
+</div>
 
 <div class="package-modal__deployment">
   <label for="packageDeployment">Metode pengerjaan</label>
+
   <select id="packageDeployment">
-  <option value="Local Only">Local Only</option>
-  <option value="Deploy dengan Free Hosting">Deploy dengan Free Hosting</option>
-</select>
+    <option value="Local Only">
+      Local Only — Tanpa biaya tambahan
+    </option>
+
+    <option value="Deploy dengan Free Hosting">
+      Deploy dengan Free Hosting — +Rp75.000
+    </option>
+
+    <option value="Deploy dengan Domain Berbayar">
+      Deploy dengan Domain Berbayar — Harga menyesuaikan
+    </option>
+  </select>
+  <div id="paidDomainOptions" class="form-group" hidden>
+  <label for="packageDomainName">
+    Domain yang diinginkan
+  </label>
+
+  <input
+    type="text"
+    id="packageDomainName"
+    placeholder="Contoh: tokobebek.com atau .id"
+  />
+
+  <small>
+    Isi jika sudah memiliki pilihan domain. Kosongkan jika belum tahu.
+  </small>
 </div>
+</div>
+
+<p class="package-modal__note">
+  Harga paket merupakan biaya jasa pembuatan website.
+  Local Only tidak dikenakan biaya deployment tambahan.
+  Deploy dengan Free Hosting dikenakan biaya tambahan Rp75.000.
+  Untuk penggunaan domain berbayar, biaya domain dan konfigurasi
+  akan dihitung berdasarkan pilihan domain dan diinformasikan
+  terlebih dahulu sebelum pengerjaan.
+</p>
 
     <p class="package-modal__note">
       Harga paket merupakan biaya jasa pembuatan website. Pilihan layanan
