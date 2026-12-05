@@ -75,30 +75,16 @@
           <li><a href="faq.html" class="nav-link">FAQ</a></li>
           <li><a href="contact.html" class="nav-link">Kontak</a></li>
         </ul>
-        <div class="nav-menu__mobile-cta">
-          <a href="#" class="btn btn--primary btn--full" data-wa-intent="start">
-            Mulai Proyek
-          </a>
-        </div>
       </nav>
 
-      <div class="navbar__actions">
-        <a href="#" class="btn btn--primary navbar__cta" data-wa-intent="start">
-          Mulai Proyek
-        </a>
-        <button
-          class="nav-toggle"
-          id="navToggle"
-          type="button"
-          aria-label="Buka menu navigasi"
-          aria-expanded="false"
-          aria-controls="navMenu"
-        >
-          <span class="nav-toggle__line"></span>
-          <span class="nav-toggle__line"></span>
-          <span class="nav-toggle__line"></span>
-        </button>
-      </div>
+      <div class="language-switch">
+  <button type="button" class="language-option active" data-lang="id">
+    ID
+  </button>
+  <button type="button" class="language-option" data-lang="en">
+    EN
+  </button>
+</div>
     </div>
   </header>
 
@@ -649,13 +635,55 @@
       </div>
 
       <div class="footer__bottom">
-        <p>&copy; <span id="currentYear"></span> Siteasy. Hak cipta dilindungi.</p>
+        <p>&copy; <span id="currentYear"></span> Siteasy - Hak cipta dilindungi</p>
         <p class="footer__credit">Dibuat dengan sepenuh hati untuk mahasiswa dan kreator digital</p>
       </div>
     </div>
   </footer>
 
+<!-- Siteasy Floating WhatsApp -->
+<div class="siteasy-float" id="siteasyFloat">
+  <a
+    href="#"
+    class="siteasy-float__option"
+    id="siteasyFloatWhatsApp"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat WhatsApp Siteasy"
+  >
+    <span class="siteasy-float__option-icon">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .1 5.4.1 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6a12 12 0 0 0 5.9 1.5h.1c6.6 0 12-5.4 12-12a11.9 11.9 0 0 0-3.7-8.4ZM12.1 21.8a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12c0-5.5 4.4-9.9 9.9-9.9 2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.4-4.4 9.8-9.9 9.8Zm5.4-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.3s1 2.6 1.1 2.8c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.3.2-.6.2-1.1.2-1.2-.1-.2-.3-.3-.6-.5Z"/>
+      </svg>
+    </span>
+
+    <span class="siteasy-float__option-text">Chat WhatsApp</span>
+  </a>
+
+  <button
+    type="button"
+    class="siteasy-float__toggle"
+    id="siteasyFloatToggle"
+    aria-label="Buka menu chat Siteasy"
+    aria-expanded="false"
+  >
+    <svg class="siteasy-float__icon-chat" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7A8.4 8.4 0 0 1 4 11.5a8.5 8.5 0 0 1 17 0Z"/>
+      <path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01"/>
+    </svg>
+
+    <svg class="siteasy-float__icon-close" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" aria-hidden="true">
+      <path d="m18 6-12 12M6 6l12 12"/>
+    </svg>
+  </button>
+</div>
+
   <!-- Main Script -->
   <script src="js/script.js"></script>
+<script src="js/language.js"></script>
 </body>
 </html>

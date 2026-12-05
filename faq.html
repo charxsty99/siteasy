@@ -20,30 +20,53 @@
     <div class="blob blob--mint"></div>
   </div>
 
-  <!-- Announcement Bar -->
-  <div class="announcement-bar" role="region" aria-label="Pengumuman proyek baru">
+  <!-- A. Announcement Bar -->
+  <div
+    class="announcement-bar"
+    id="announcementBar"
+    data-status="open"
+    role="region"
+    aria-label="Pengumuman proyek baru"
+  >
     <div class="container announcement-bar__inner">
-      <span class="announcement-badge">PROYEK DIBUKA</span>
+
+      <span class="announcement-badge" id="announcementBadge">
+        We're Open!
+      </span>
+
       <div class="announcement-marquee">
-        <div class="announcement-marquee__track">
-          <span>We're Open! Kami menerima proyek baru untuk tugas kuliah, portofolio, dan proyek kampus.</span>
-          <span aria-hidden="true">We're Open! Kami menerima proyek baru untuk tugas kuliah, portofolio, dan proyek kampus.</span>
+        <div class="announcement-marquee__track" aria-label="Pengumuman Siteasy">
+
+          <span id="announcementMessage">
+            ✦ BATCH 01 · 6 SLOT TERSEDIA ✦ 4 PELANGGAN PERTAMA DISKON 20%
+            ✦ PENGERJAAN BERDASARKAN ANTREAN DAN KETERSEDIAAN TIM
+            ✦ MINGGU LIBUR OPERASIONAL
+          </span>
+
+          <span aria-hidden="true">
+            ✦ BATCH 01 · 6 SLOT TERSEDIA ✦ 4 PELANGGAN PERTAMA DISKON 20%
+            ✦ PENGERJAAN BERDASARKAN ANTREAN DAN KETERSEDIAAN TIM
+            ✦ MINGGU LIBUR OPERASIONAL
+          </span>
+
         </div>
       </div>
-      <a href="index.html#contact" class="announcement-link" data-wa-intent="general">
-        Konsultasi sekarang <span aria-hidden="true">&rarr;</span>
-      </a>
     </div>
   </div>
 
-  <!-- Navbar -->
+  <!-- B. Navbar -->
   <header class="navbar" id="navbar">
     <div class="container navbar__inner">
-      <a href="index.html" class="brand" aria-label="Siteasy Beranda">
-        <img src="./assets/siteasy-logo.png" alt="Siteasy" class="brand__image" />
+
+      <a href="index.html#home" class="brand" aria-label="Beranda Siteasy">
+        <img
+          src="./assets/siteasy-logo.png"
+          alt="Siteasy"
+          class="brand__image"
+        />
       </a>
 
-      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">Beranda</a></li>
           <li><a href="index.html#services" class="nav-link">Layanan</a></li>
@@ -52,36 +75,31 @@
           <li><a href="faq.html" class="nav-link">FAQ</a></li>
           <li><a href="contact.html" class="nav-link">Kontak</a></li>
         </ul>
-        <div class="nav-menu__mobile-cta">
-          <a href="#" class="btn btn--primary btn--full" data-wa-intent="start">
-            Mulai Proyek
-          </a>
-        </div>
       </nav>
 
-      <div class="navbar__actions">
-        <a href="#" class="btn btn--primary navbar__cta" data-wa-intent="start">
-          Mulai Proyek
-        </a>
-        <button class="nav-toggle" id="navToggle" type="button"
-          aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
-          <span class="nav-toggle__line"></span>
-          <span class="nav-toggle__line"></span>
-          <span class="nav-toggle__line"></span>
+      <div class="language-switch">
+        <button type="button" class="language-option active" data-lang="id">
+          ID
+        </button>
+        <button type="button" class="language-option" data-lang="en">
+          EN
         </button>
       </div>
+
     </div>
   </header>
 
   <main>
-    <!-- FAQ Section -->
+
+    <!-- C. FAQ Section -->
     <section class="section faq" id="faq">
       <div class="container">
+
         <div class="section-header reveal">
-           <span class="section-eyebrow eyebrow--peach faq-eyebrow">FAQ</span>
+          <span class="section-eyebrow eyebrow--peach faq-eyebrow">FAQ</span>
           <h1 class="section-title">Ada yang Ingin Kamu Tanyakan?</h1>
           <p class="section-subtitle">
-              Masih ada yang bikin kamu penasaran sebelum bikin website bareng Siteasy? Cek beberapa pertanyaan yang sering diajukan di sini.
+            Masih ada yang bikin kamu penasaran sebelum bikin website bareng Siteasy? Cek beberapa pertanyaan yang sering diajukan di sini.
           </p>
         </div>
 
@@ -159,25 +177,25 @@
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-answer" hidden>
-<p>
-  Untuk saat ini, Siteasy belum menyediakan layanan pemeliharaan atau
-  pengelolaan website secara berkala. Setelah website selesai dan
-  diserahkan, kamu bisa mengelolanya sendiri menggunakan source code
-  dan panduan yang sudah diberikan.
-</p>
+              <p>
+                Untuk saat ini, Siteasy belum menyediakan layanan pemeliharaan atau
+                pengelolaan website secara berkala. Setelah website selesai dan
+                diserahkan, kamu bisa mengelolanya sendiri menggunakan source code
+                dan panduan yang sudah diberikan.
+              </p>
 
-<p>
-  Tapi tenang, setiap proyek tetap mendapatkan
-  <strong>garansi perbaikan bug selama 14 hari sejak serah terima</strong>.
-  Garansi ini berlaku untuk kendala teknis yang berasal dari pengerjaan
-  Siteasy dan masih sesuai dengan kesepakatan awal. Garansi tidak mencakup
-  penambahan fitur, perubahan desain, atau perubahan konten.
-</p>
+              <p>
+                Tapi tenang, setiap proyek tetap mendapatkan
+                <strong>garansi perbaikan bug selama 14 hari sejak serah terima</strong>.
+                Garansi ini berlaku untuk kendala teknis yang berasal dari pengerjaan
+                Siteasy dan masih sesuai dengan kesepakatan awal. Garansi tidak mencakup
+                penambahan fitur, perubahan desain, atau perubahan konten.
+              </p>
 
-<p>
-  Setelah masa garansi berakhir, pengelolaan website dan keamanan akun
-  menjadi tanggung jawab kamu.
-</p>
+              <p>
+                Setelah masa garansi berakhir, pengelolaan website dan keamanan akun
+                menjadi tanggung jawab kamu.
+              </p>
             </div>
           </div>
 
@@ -189,7 +207,7 @@
             </button>
             <div class="faq-answer" hidden>
               <p>
-                   Siteasy melayani pembuatan Landing Page, Website Informasi, dan Website Interaktif Sederhana. Kalau kamu membutuhkan fitur yang lebih kompleks, seperti payment gateway atau sistem database, kita perlu diskusikan dulu apakah kebutuhan tersebut bisa dikerjakan oleh tim Siteasy.
+                Siteasy melayani pembuatan Landing Page, Website Informasi, dan Website Interaktif Sederhana. Kalau kamu membutuhkan fitur yang lebih kompleks, seperti payment gateway atau sistem database, kita perlu diskusikan dulu apakah kebutuhan tersebut bisa dikerjakan oleh tim Siteasy.
               </p>
             </div>
           </div>
@@ -197,17 +215,26 @@
         </div>
       </div>
     </section>
+
   </main>
 
-  <!-- Footer -->
+  <!-- D. Footer -->
   <footer class="footer">
     <div class="container">
+
       <div class="footer__grid">
+
         <div class="footer__brand">
-          <a href="index.html" class="brand" aria-label="Siteasy Beranda">
-            <img src="./assets/siteasy-logo.png" alt="Siteasy" class="brand__image" />
+          <a href="index.html#home" class="brand" aria-label="Beranda Siteasy">
+            <img
+              src="./assets/siteasy-logo.png"
+              alt="Siteasy"
+              class="brand__image"
+            />
           </a>
+
           <p class="footer__tagline">Your Idea, Our Website.</p>
+
           <p class="footer__desc">
             Partner kreatif pembuatan website modern dan responsif untuk mahasiswa, pelajar, kreator, organisasi, dan UMKM.
           </p>
@@ -228,19 +255,89 @@
         <div class="footer__contact">
           <h3 class="footer__heading">Kontak</h3>
           <ul class="footer__links">
-            <li><a href="#" data-wa-intent="general" id="footerWaLink">Konsultasi lewat WhatsApp</a></li>
-            <li><a href="mailto:hellositeasy@gmail.com" id="footerEmailLink">hellositeasy@gmail.com</a></li>
+            <li>
+              <a href="#" data-wa-intent="general" id="footerWaLink">
+                Konsultasi lewat WhatsApp
+              </a>
+            </li>
+            <li>
+              <a href="mailto:hellositeasy@gmail.com" id="footerEmailLink">
+                hellositeasy@gmail.com
+              </a>
+            </li>
           </ul>
         </div>
+
       </div>
 
       <div class="footer__bottom">
-        <p>&copy; <span id="currentYear"></span> Siteasy. Hak cipta dilindungi.</p>
-        <p class="footer__credit">Dibuat dengan sepenuh hati untuk pelajar, mahasiswa, dan kreator digital</p>
+        <p>&copy; <span id="currentYear"></span> Siteasy - Hak cipta dilindungi</p>
+        <p class="footer__credit">
+          Dibuat dengan sepenuh hati untuk pelajar, mahasiswa, dan kreator digital
+        </p>
       </div>
+
     </div>
   </footer>
 
+  <!-- E. Siteasy Floating WhatsApp -->
+  <div class="siteasy-float" id="siteasyFloat">
+
+    <a
+      href="#"
+      class="siteasy-float__option"
+      id="siteasyFloatWhatsApp"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat WhatsApp Siteasy"
+    >
+      <span class="siteasy-float__option-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .1 5.4.1 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6a12 12 0 0 0 5.9 1.5h.1c6.6 0 12-5.4 12-12a11.9 11.9 0 0 0-3.7-8.4ZM12.1 21.8a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12c0-5.5 4.4-9.9 9.9-9.9 2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.4-4.4 9.8-9.9 9.8Zm5.4-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.3s1 2.6 1.1 2.8c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.3.2-.6.2-1.1.2-1.2-.1-.2-.3-.3-.6-.5Z"/>
+        </svg>
+      </span>
+
+      <span class="siteasy-float__option-text">Chat WhatsApp</span>
+    </a>
+
+    <button
+      type="button"
+      class="siteasy-float__toggle"
+      id="siteasyFloatToggle"
+      aria-label="Buka menu chat Siteasy"
+      aria-expanded="false"
+    >
+      <svg
+        class="siteasy-float__icon-chat"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7A8.4 8.4 0 0 1 4 11.5a8.5 8.5 0 0 1 17 0Z"/>
+        <path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01"/>
+      </svg>
+
+      <svg
+        class="siteasy-float__icon-close"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        aria-hidden="true"
+      >
+        <path d="m18 6-12 12M6 6l12 12"/>
+      </svg>
+    </button>
+
+  </div>
+
   <script src="js/script.js"></script>
+  <script src="js/language.js"></script>
+
 </body>
 </html>

@@ -7,10 +7,10 @@
   <meta name="description" content="Tentukan kebutuhan website kamu bersama Siteasy." />
   <title>Buat Website Sendiri — Siteasy</title>
 
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-
   <link rel="stylesheet" href="css/style.css" />
 </head>
 
@@ -23,11 +23,45 @@
     <div class="blob blob--mint"></div>
   </div>
 
-  <!-- Navbar -->
+  <!-- A. Announcement Bar -->
+  <div
+    class="announcement-bar"
+    id="announcementBar"
+    data-status="open"
+    role="region"
+    aria-label="Pengumuman proyek baru"
+  >
+    <div class="container announcement-bar__inner">
+
+      <span class="announcement-badge" id="announcementBadge">
+        We're Open!
+      </span>
+
+      <div class="announcement-marquee">
+        <div class="announcement-marquee__track" aria-label="Pengumuman Siteasy">
+
+          <span id="announcementMessage">
+            ✦ BATCH 01 · 6 SLOT TERSEDIA ✦ 4 PELANGGAN PERTAMA DISKON 20%
+            ✦ PENGERJAAN BERDASARKAN ANTREAN DAN KETERSEDIAAN TIM
+            ✦ MINGGU LIBUR OPERASIONAL
+          </span>
+
+          <span aria-hidden="true">
+            ✦ BATCH 01 · 6 SLOT TERSEDIA ✦ 4 PELANGGAN PERTAMA DISKON 20%
+            ✦ PENGERJAAN BERDASARKAN ANTREAN DAN KETERSEDIAAN TIM
+            ✦ MINGGU LIBUR OPERASIONAL
+          </span>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- B. Navbar -->
   <header class="navbar" id="navbar">
     <div class="container navbar__inner">
 
-      <a href="index.html" class="brand" aria-label="Siteasy Beranda">
+      <a href="index.html#home" class="brand" aria-label="Beranda Siteasy">
         <img
           src="./assets/siteasy-logo.png"
           alt="Siteasy"
@@ -35,7 +69,7 @@
         />
       </a>
 
-      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">Beranda</a></li>
           <li><a href="index.html#services" class="nav-link">Layanan</a></li>
@@ -44,30 +78,14 @@
           <li><a href="faq.html" class="nav-link">FAQ</a></li>
           <li><a href="contact.html" class="nav-link">Kontak</a></li>
         </ul>
-
-        <div class="nav-menu__mobile-cta">
-          <a href="index.html#home-cta" class="btn btn--primary btn--full">
-            Konsultasi
-          </a>
-        </div>
       </nav>
 
-      <div class="navbar__actions">
-        <a href="index.html#home-cta" class="btn btn--primary navbar__cta">
-          Konsultasi
-        </a>
-
-        <button
-          class="nav-toggle"
-          id="navToggle"
-          type="button"
-          aria-label="Buka menu navigasi"
-          aria-expanded="false"
-          aria-controls="navMenu"
-        >
-          <span class="nav-toggle__line"></span>
-          <span class="nav-toggle__line"></span>
-          <span class="nav-toggle__line"></span>
+      <div class="language-switch">
+        <button type="button" class="language-option active" data-lang="id">
+          ID
+        </button>
+        <button type="button" class="language-option" data-lang="en">
+          EN
         </button>
       </div>
 
@@ -76,10 +94,11 @@
 
   <main>
 
-    <!-- Page Heading -->
-    <section class="build-hero">
+    <!-- C. Page Heading -->
+    <section class="section build-hero">
       <div class="container">
-        <div class="section-header">
+
+        <div class="section-header reveal">
           <span class="section-eyebrow eyebrow--peach">
             Buat Website Sendiri
           </span>
@@ -92,10 +111,11 @@
             Isi formulir berikut untuk kasih tahu kebutuhan website kamu
           </p>
         </div>
+
       </div>
     </section>
 
-    <!-- Build Form -->
+    <!-- D. Build Form -->
     <section class="build-section">
       <div class="container">
 
@@ -114,64 +134,69 @@
 
             <div class="build-field">
               <label for="websiteType">Jenis website</label>
-<select id="websiteType" name="websiteType" required>
-  <option value="">Pilih jenis website</option>
-  <option value="Tugas Kuliah / Proyek Mahasiswa">Tugas Kuliah / Proyek Mahasiswa</option>
-  <option value="Portofolio Pribadi">Portofolio Pribadi</option>
-  <option value="Website Event">Website Acara</option>
-  <option value="Landing Page Promosi">Halaman Promosi</option>
-  <option value="Portofolio Profesional">Portofolio Profesional</option>
-  <option value="Website Organisasi / Komunitas">Website Organisasi / Komunitas</option>
-  <option value="Company Profile UMKM">Profil Perusahaan UMKM</option>
-  <option value="Katalog Produk Statis">Katalog Produk Statis</option>
-</select>
+
+              <select id="websiteType" name="websiteType" required>
+                <option value="">Pilih jenis website</option>
+                <option value="Tugas Kuliah / Proyek Mahasiswa">Tugas Kuliah / Proyek Mahasiswa</option>
+                <option value="Portofolio Pribadi">Portofolio Pribadi</option>
+                <option value="Website Event">Website Acara</option>
+                <option value="Landing Page Promosi">Halaman Promosi</option>
+                <option value="Portofolio Profesional">Portofolio Profesional</option>
+                <option value="Website Organisasi / Komunitas">Website Organisasi / Komunitas</option>
+                <option value="Company Profile UMKM">Profil Perusahaan UMKM</option>
+                <option value="Katalog Produk Statis">Katalog Produk Statis</option>
+              </select>
             </div>
 
             <div class="build-field">
               <label>Metode pengerjaan</label>
-  <div class="build-options">
-    <label class="build-option">
-      <input type="radio" name="deployment" value="Local" required />
-      <span>
-        <strong>Lokal</strong>
-        <small>Website dan source code diserahkan tanpa proses publikasi online.</small>
-      </span>
-    </label>
 
-    <label class="build-option">
-      <input type="radio" name="deployment" value="Deploy dengan Free Hosting" />
-      <span>
-        <strong>Publikasi dengan Hosting Gratis</strong>
-        <small>Website akan dipublikasikan menggunakan layanan hosting gratis.</small>
-      </span>
-    </label>
-  </div>
-</div>
+              <div class="build-options">
 
-<div class="build-field">
-  <label>Penggunaan email</label>
+                <label class="build-option">
+                  <input type="radio" name="deployment" value="Local" required />
+                  <span>
+                    <strong>Lokal</strong>
+                    <small>Website dan source code diserahkan tanpa proses publikasi online.</small>
+                  </span>
+                </label>
 
-  <div class="build-options">
-    <label class="build-option">
-      <input type="radio" name="emailOption" value="Email sendiri" required />
-      <span>
-        <strong>Menggunakan email sendiri</strong>
-        <small>Kamu menyediakan alamat email sendiri.</small>
-      </span>
-    </label>
+                <label class="build-option">
+                  <input type="radio" name="deployment" value="Deploy dengan Free Hosting" />
+                  <span>
+                    <strong>Publikasi dengan Hosting Gratis</strong>
+                    <small>Website akan dipublikasikan menggunakan layanan hosting gratis.</small>
+                  </span>
+                </label>
 
-    <label class="build-option">
-      <input type="radio" name="emailOption" value="Email buatan Siteasy" />
-      <span>
-        <strong>Menggunakan email buatan Siteasy</strong>
-        <small>Biaya pembuatan email Rp5.000.</small>
-      </span>
-    </label>
-  </div>
-</div>
+              </div>
+            </div>
+
+            <div class="build-field">
+              <label>Penggunaan email</label>
+
+              <div class="build-options">
+
+                <label class="build-option">
+                  <input type="radio" name="emailOption" value="Email sendiri" required />
+                  <span>
+                    <strong>Menggunakan email sendiri</strong>
+                    <small>Kamu menyediakan alamat email sendiri.</small>
+                  </span>
+                </label>
+
+                <label class="build-option">
+                  <input type="radio" name="emailOption" value="Email buatan Siteasy" />
+                  <span>
+                    <strong>Menggunakan email buatan Siteasy</strong>
+                    <small>Biaya pembuatan email Rp5.000.</small>
+                  </span>
+                </label>
+
+              </div>
+            </div>
 
           </div>
-          <!-- Penutup 01 Kebutuhan Dasar -->
 
           <!-- 02 Struktur Website -->
           <div class="build-card" id="websiteStructure">
@@ -188,13 +213,9 @@
               <label>Struktur website</label>
 
               <div class="build-options">
+
                 <label class="build-option">
-                  <input
-                    type="radio"
-                    name="structure"
-                    value="One Page"
-                    required
-                  />
+                  <input type="radio" name="structure" value="One Page" required />
                   <span>
                     <strong>One Page</strong>
                     <small>Semua informasi ditampilkan dalam satu halaman.</small>
@@ -202,16 +223,13 @@
                 </label>
 
                 <label class="build-option">
-                  <input
-                    type="radio"
-                    name="structure"
-                    value="Multi-Page"
-                  />
+                  <input type="radio" name="structure" value="Multi-Page" />
                   <span>
                     <strong>Multi-Page</strong>
                     <small>Informasi dibagi menjadi beberapa halaman terpisah.</small>
                   </span>
                 </label>
+
               </div>
             </div>
 
@@ -238,6 +256,7 @@
 
             <div class="build-field">
               <label>Bagian tambahan yang dibutuhkan</label>
+
               <p class="build-helper">
                 Pilih bagian yang ingin ditambahkan ke website.
               </p>
@@ -270,6 +289,7 @@
               <label>Apakah sudah memiliki referensi desain?</label>
 
               <div class="build-options">
+
                 <label class="build-option">
                   <input type="radio" name="designReference" value="Sudah memiliki referensi" required />
                   <span>
@@ -285,6 +305,7 @@
                     <small>Aku membutuhkan bantuan untuk menentukan desain.</small>
                   </span>
                 </label>
+
               </div>
             </div>
 
@@ -303,6 +324,7 @@
               <label>Apakah membutuhkan bantuan desain dari Siteasy?</label>
 
               <div class="build-options">
+
                 <label class="build-option">
                   <input type="radio" name="designHelp" value="Ya" required />
                   <span><strong>Ya</strong></span>
@@ -312,6 +334,7 @@
                   <input type="radio" name="designHelp" value="Tidak" />
                   <span><strong>Tidak</strong></span>
                 </label>
+
               </div>
             </div>
 
@@ -332,6 +355,7 @@
               <label>Apakah ada fitur atau layanan tambahan yang dibutuhkan?</label>
 
               <div class="build-options">
+
                 <label class="build-option">
                   <input type="radio" name="additional" value="Ya" required />
                   <span>
@@ -347,6 +371,7 @@
                     <small>Aku hanya membutuhkan fitur utama website.</small>
                   </span>
                 </label>
+
               </div>
             </div>
 
@@ -393,16 +418,88 @@
 
   </main>
 
-  <!-- Footer -->
+  <!-- E. Footer -->
   <footer class="footer">
     <div class="container">
-      <div class="footer__bottom">
-        <p>&copy; <span id="currentYear"></span> Siteasy. Hak cipta dilindungi</p>
-        <p class="footer__credit">Dibuat dengan sepenuh hati untuk pelajar, mahasiswa &amp; kreator digital</p>
+
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <a href="index.html#home" class="brand" aria-label="Beranda Siteasy">
+            <img
+              src="./assets/siteasy-logo.png"
+              alt="Siteasy"
+              class="brand__image"
+            />
+          </a>
+
+          <p class="footer__tagline">Your Idea, Our Website.</p>
+
+          <p class="footer__desc">
+            Partner kreatif pembuatan website modern dan responsif untuk mahasiswa, tugas proyek, dan portofolio digital.
+          </p>
+        </div>
+
+        <div class="footer__nav">
+          <h3 class="footer__heading">Navigasi</h3>
+
+          <ul class="footer__links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="index.html#services">Layanan</a></li>
+            <li><a href="index.html#packages">Pilih Website</a></li>
+            <li><a href="how-it-works.html">Cara Kerja</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h3 class="footer__heading">Kontak</h3>
+
+          <ul class="footer__links">
+            <li>
+              <a
+                href="https://wa.me/6288983469112?text=Halo%2C%20Siteasy%21%20Saya%20ingin%20bertanya%20atau%20menyampaikan%20sesuatu.%20Apakah%20bisa%20dibantu%3F"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp
+              </a>
+            </li>
+
+            <li>
+              <a href="mailto:hellositeasy@gmail.com">
+                hellositeasy@gmail.com
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.instagram.com/siteasy.id/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                @siteasy.id
+              </a>
+            </li>
+          </ul>
+        </div>
+
       </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="currentYear"></span> Siteasy - Hak cipta dilindungi</p>
+
+        <p class="footer__credit">
+          Dibuat dengan sepenuh hati untuk pelajar, mahasiswa, dan kreator digital
+        </p>
+      </div>
+
     </div>
   </footer>
 
   <script src="js/script.js"></script>
+  <script src="js/language.js"></script>
+
 </body>
 </html>

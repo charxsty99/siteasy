@@ -20,31 +20,53 @@
     <div class="blob blob--mint"></div>
   </div>
 
-  <!-- Announcement Bar -->
-  <div class="announcement-bar" role="region" aria-label="Pengumuman proyek baru">
+  <!-- A. Announcement Bar -->
+  <div
+    class="announcement-bar"
+    id="announcementBar"
+    data-status="open"
+    role="region"
+    aria-label="Pengumuman proyek baru"
+  >
     <div class="container announcement-bar__inner">
-      <span class="announcement-badge">PROYEK DIBUKA</span>
+
+      <span class="announcement-badge" id="announcementBadge">
+        We're Open!
+      </span>
+
       <div class="announcement-marquee">
-        <div class="announcement-marquee__track">
-          <span>We're Open! Kami menerima proyek baru untuk tugas kuliah, portofolio, dan proyek kampus.</span>
-          <span aria-hidden="true">We're Open! Kami menerima proyek baru untuk tugas kuliah, portofolio, dan proyek kampus.</span>
+        <div class="announcement-marquee__track" aria-label="Pengumuman Siteasy">
+
+          <span id="announcementMessage">
+            ✦ BATCH 01 · 6 SLOT TERSEDIA ✦ 4 PELANGGAN PERTAMA DISKON 20%
+            ✦ PENGERJAAN BERDASARKAN ANTREAN DAN KETERSEDIAAN TIM
+            ✦ MINGGU LIBUR OPERASIONAL
+          </span>
+
+          <span aria-hidden="true">
+            ✦ BATCH 01 · 6 SLOT TERSEDIA ✦ 4 PELANGGAN PERTAMA DISKON 20%
+            ✦ PENGERJAAN BERDASARKAN ANTREAN DAN KETERSEDIAAN TIM
+            ✦ MINGGU LIBUR OPERASIONAL
+          </span>
+
         </div>
       </div>
-    <a href="#" class="btn btn--secondary btn--full"
-      data-wa-intent="general">
-      Chat lewat WhatsApp
-    </a>
     </div>
   </div>
 
-  <!-- Navbar -->
+  <!-- B. Navbar -->
   <header class="navbar" id="navbar">
     <div class="container navbar__inner">
-      <a href="index.html" class="brand" aria-label="Siteasy Beranda">
-        <img src="./assets/siteasy-logo.png" alt="Siteasy" class="brand__image" />
+
+      <a href="index.html#home" class="brand" aria-label="Beranda Siteasy">
+        <img
+          src="./assets/siteasy-logo.png"
+          alt="Siteasy"
+          class="brand__image"
+        />
       </a>
 
-      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">Beranda</a></li>
           <li><a href="index.html#services" class="nav-link">Layanan</a></li>
@@ -53,31 +75,26 @@
           <li><a href="faq.html" class="nav-link">FAQ</a></li>
           <li><a href="contact.html" class="nav-link">Kontak</a></li>
         </ul>
-        <div class="nav-menu__mobile-cta">
-          <a href="https://wa.me/6288983469112?text=Halo%2C%20Siteasy%21%20Saya%20ingin%20bertanya%20atau%20menyampaikan%20sesuatu.%20Apakah%20bisa%20dibantu%3F" class="btn btn--primary btn--full" target="_blank" rel="noopener noreferrer">
-            Mulai Proyek
-          </a>
-        </div>
       </nav>
 
-      <div class="navbar__actions">
-        <a href="https://wa.me/6288983469112?text=Halo%2C%20Siteasy%21%20Saya%20ingin%20bertanya%20atau%20menyampaikan%20sesuatu.%20Apakah%20bisa%20dibantu%3F" class="btn btn--primary navbar__cta" target="_blank" rel="noopener noreferrer">
-          Mulai Proyek
-        </a>
-        <button class="nav-toggle" id="navToggle" type="button"
-          aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
-          <span class="nav-toggle__line"></span>
-          <span class="nav-toggle__line"></span>
-          <span class="nav-toggle__line"></span>
+      <div class="language-switch">
+        <button type="button" class="language-option active" data-lang="id">
+          ID
+        </button>
+        <button type="button" class="language-option" data-lang="en">
+          EN
         </button>
       </div>
+
     </div>
   </header>
 
   <main>
-    <!-- Pengantar Kontak -->
+
+    <!-- C. Pengantar Kontak -->
     <section class="section contact" id="contact">
       <div class="container">
+
         <div class="section-header reveal">
           <span class="section-eyebrow eyebrow--lavender">Hubungi Kami</span>
           <h1 class="section-title">Ada yang Ingin Kamu Sampaikan?</h1>
@@ -153,6 +170,7 @@
         </div>
 
         <div class="steps-grid">
+
           <div class="step-card reveal">
             <div class="step-card__number step-num--1">01</div>
             <h3 class="step-card__title">Pertanyaan</h3>
@@ -176,18 +194,26 @@
               Punya ide atau masukan untuk Siteasy? Kami terbuka untuk mendengar pendapatmu.
             </p>
           </div>
+
         </div>
       </div>
     </section>
+
   </main>
 
-  <!-- Footer -->
+  <!-- D. Footer -->
   <footer class="footer">
     <div class="container">
+
       <div class="footer__grid">
+
         <div class="footer__brand">
-          <a href="index.html" class="brand" aria-label="Siteasy Beranda">
-            <img src="./assets/siteasy-logo.png" alt="Siteasy" class="brand__image" />
+          <a href="index.html#home" class="brand" aria-label="Beranda Siteasy">
+            <img
+              src="./assets/siteasy-logo.png"
+              alt="Siteasy"
+              class="brand__image"
+            />
           </a>
           <p class="footer__tagline">Your Idea, Our Website.</p>
           <p class="footer__desc">
@@ -210,20 +236,38 @@
         <div class="footer__contact">
           <h3 class="footer__heading">Kontak</h3>
           <ul class="footer__links">
-            <li><a href="https://wa.me/6288983469112?text=Halo%2C%20Siteasy%21%20Saya%20ingin%20bertanya%20atau%20menyampaikan%20sesuatu.%20Apakah%20bisa%20dibantu%3F" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
-            <li><a href="mailto:hellositeasy@gmail.com">hellositeasy@gmail.com</a></li>
-            <li><a href="https://www.instagram.com/siteasy.id/" target="_blank" rel="noopener noreferrer">@siteasy.id</a></li>
+            <li>
+              <a href="https://wa.me/6288983469112?text=Halo%2C%20Siteasy%21%20Saya%20ingin%20bertanya%20atau%20menyampaikan%20sesuatu.%20Apakah%20bisa%20dibantu%3F" target="_blank" rel="noopener noreferrer">
+                WhatsApp
+              </a>
+            </li>
+            <li>
+              <a href="mailto:hellositeasy@gmail.com">
+                hellositeasy@gmail.com
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/siteasy.id/" target="_blank" rel="noopener noreferrer">
+                @siteasy.id
+              </a>
+            </li>
           </ul>
         </div>
+
       </div>
 
       <div class="footer__bottom">
-        <p>&copy; <span id="currentYear"></span> Siteasy. Hak cipta dilindungi.</p>
-        <p class="footer__credit">Dibuat dengan sepenuh hati untuk pelajar, mahasiswa, dan kreator digital</p>
+        <p>&copy; <span id="currentYear"></span> Siteasy - Hak cipta dilindungi</p>
+        <p class="footer__credit">
+          Dibuat dengan sepenuh hati untuk pelajar, mahasiswa, dan kreator digital
+        </p>
       </div>
+
     </div>
   </footer>
 
   <script src="js/script.js"></script>
+  <script src="js/language.js"></script>
+
 </body>
 </html>
