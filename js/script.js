@@ -41,7 +41,7 @@ function buildWhatsAppUrl(message) {
  * Menginisialisasi seluruh link WhatsApp & Email berdasarkan Siteasy_CONFIG
  */
 function initContactLinks() {
-  // 1. Tombol CTA umum & Start a Project
+  // 1. Tombol CTA umum dan Mulai Proyek
   const intentButtons = document.querySelectorAll('[data-wa-intent]');
   intentButtons.forEach((btn) => {
     const intent = btn.getAttribute('data-wa-intent');
@@ -66,7 +66,7 @@ function initContactLinks() {
     'Inquiry Pembuatan Website - Siteasy'
   )}`;
 
-  const emailContactBtn = document.getElementById('emailContactBtn');
+  const emailContactBtn = document.getElementById('emailKontakBtn');
   const emailDisplayText = document.getElementById('emailDisplayText');
   const footerEmailLink = document.getElementById('footerEmailLink');
 
@@ -274,7 +274,7 @@ function updateDomainOptions() {
       ? price.dataset.deploy
       : price.dataset.local;
 
-    price.textContent = `Start from ${amount}`;
+    price.textContent = `Mulai dari ${amount}`;
   });
 }
 
@@ -394,7 +394,7 @@ const message =
     const sections = getSelected('sections');
 
     if (!websiteType || !structure || !deployment || !emailOption || !pageCount.value) {
-      priceDisplay.textContent = 'Menunggu pilihan Anda';
+      priceDisplay.textContent = 'Menunggu pilihan kamu';
       noteDisplay.textContent =
         'Lengkapi jenis website, metode pengerjaan, struktur, dan jumlah halaman untuk melihat estimasi.';
       return null;
@@ -405,21 +405,21 @@ const message =
     if (basePrice === null) {
       priceDisplay.textContent = 'Perlu konfirmasi harga';
       noteDisplay.textContent =
-        'Jenis website belum dikenali. Silakan hubungi tim Siteasy melalui WhatsApp.';
+        'Jenis website belum dikenali. Silakan hubungi tim Siteasy lewat WhatsApp.';
       return null;
     }
 
     const pages = pageCount.value;
 
     if (structure === 'One Page' && pages !== '1') {
-      priceDisplay.textContent = 'Periksa jumlah halaman';
+      priceDisplay.textContent = 'Cek jumlah halaman';
       noteDisplay.textContent =
         'Untuk struktur satu halaman, pilih jumlah 1 halaman.';
       return null;
     }
 
     if (structure === 'Multi-Page' && pages === '1') {
-      priceDisplay.textContent = 'Periksa jumlah halaman';
+      priceDisplay.textContent = 'Cek jumlah halaman';
       noteDisplay.textContent =
         'Untuk struktur beberapa halaman, pilih minimal 2 halaman.';
       return null;
@@ -491,7 +491,7 @@ const total =
   );
 }
  breakdown.push(
-  `Layanan deploy: ${formatRupiah(deployCost)}`
+  `Layanan publikasi: ${formatRupiah(deployCost)}`
 );
 
 breakdown.push(
@@ -499,7 +499,7 @@ breakdown.push(
 );
 
     if (additional === 'Ya') {
-      breakdown.push('Add Fitur: belum dihitung, menunggu konsultasi melalui WhatsApp');
+      breakdown.push('Fitur tambahan: belum dihitung, menunggu konsultasi melalui WhatsApp');
     }
 
     if (needsOtherReview) {
@@ -588,13 +588,13 @@ breakdown.push(
   `Halaman tambahan (${estimate.extraPageCount}): ${formatRupiah(estimate.extraPageCost)}`,
   `Bagian tambahan (${estimate.sectionCount}): ${formatRupiah(estimate.sectionCost)}`,
   `Bantuan desain: ${formatRupiah(estimate.designCost)}`,
-  `Layanan deploy: ${formatRupiah(estimate.deployCost)}`,
+  `Layanan publikasi: ${formatRupiah(estimate.deployCost)}`,
   `Email (${estimate.emailOption}): ${formatRupiah(estimate.emailCost)}`
 ];
 
     if (estimate.additional === 'Ya') {
       priceDetails.push(
-        'Add Fitur: belum dihitung, menunggu konsultasi melalui WhatsApp'
+        'Fitur tambahan: belum dihitung, menunggu konsultasi melalui WhatsApp'
       );
     }
 
@@ -628,7 +628,7 @@ breakdown.push(
       `Referensi desain: ${designReference || 'Belum dipilih'}`,
       `Materi yang dimiliki: ${materials.join(', ') || 'Belum dipilih'}`,
       `Bantuan desain Siteasy: ${estimate.designHelp || 'Belum dipilih'}`,
-      `Add Fitur: ${estimate.additional || 'Belum dipilih'}`,
+      `Fitur tambahan: ${estimate.additional || 'Belum dipilih'}`,
       '',
       'RINCIAN PERKIRAAN BIAYA',
       ...priceDetails,
