@@ -21,40 +21,6 @@
     <div class="blob blob--mint"></div>
   </div>
 
-<!-- A. Announcement Bar -->
-<div
-  class="announcement-bar"
-  id="announcementBar"
-  data-status="open"
-  role="region"
-  aria-label="Pengumuman proyek baru"
->
-  <div class="container announcement-bar__inner">
-
-    <span class="announcement-badge" id="announcementBadge">
-      We're Open!
-</span>
-
-    <div class="announcement-marquee">
-      <div class="announcement-marquee__track" aria-label="Pengumuman Siteasy">
-
-        <span id="announcementMessage">
-          ✦ BATCH 01 · 6 SLOT TERSEDIA ✦ 4 PELANGGAN PERTAMA DISKON 20%
-          ✦ PENGERJAAN BERDASARKAN ANTREAN DAN KETERSEDIAAN TIM
-          ✦ MINGGU LIBUR OPERASIONAL
-        </span>
-
-        <span aria-hidden="true">
-          ✦ BATCH 01 · 6 SLOT TERSEDIA ✦ 4 PELANGGAN PERTAMA DISKON 20%
-          ✦ PENGERJAAN BERDASARKAN ANTREAN DAN KETERSEDIAAN TIM
-          ✦ MINGGU LIBUR OPERASIONAL
-        </span>
-
-      </div>
-    </div>
-  </div>
-</div>
-
   <!-- B. Navbar -->
   <header class="navbar" id="navbar">
     <div class="container navbar__inner">
@@ -76,6 +42,19 @@
           <li><a href="contact.html" class="nav-link">Kontak</a></li>
         </ul>
       </nav>
+
+      <button
+  type="button"
+  class="nav-toggle"
+  id="navToggle"
+  aria-label="Buka menu navigasi"
+  aria-expanded="false"
+  aria-controls="navMenu"
+>
+  <span class="nav-toggle__line"></span>
+  <span class="nav-toggle__line"></span>
+  <span class="nav-toggle__line"></span>
+</button>
 
       <div class="language-switch">
   <button type="button" class="language-option active" data-lang="id">
@@ -562,29 +541,6 @@
         <div class="contact-card reveal">
           <div class="contact-card__decor contact-card__decor--1" aria-hidden="true"></div>
           <div class="contact-card__decor contact-card__decor--2" aria-hidden="true"></div>
-
-          <div class="contact-card__content">
-            <span class="contact-pill">Siap Mulai Kolaborasi?</span>
-            <h2 class="contact-card__title">Yuk, Wujudkan Website Impianmu!</h2>
-            <p class="contact-card__subtitle">
-              Punya rencana membuat website? Ceritakan kebutuhanmu ke Siteasy. Mulai dari tugas kuliah, portofolio, organisasi, sampai bisnis, kita bahas bersama.
-            </p>
-            <div class="contact-card__actions">
-              <a href="#" class="btn btn--whatsapp btn--lg" id="whatsappKontakBtn" data-wa-intent="general">
-                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12.031 2C6.508 2 2.023 6.485 2.023 12.008C2.023 13.772 2.484 15.494 3.36 17.012L2 22L7.115 20.658C8.583 21.458 10.289 21.881 12.031 21.881H12.035C17.557 21.881 22.043 17.396 22.043 11.873C22.043 9.204 21.004 6.695 19.117 4.808C17.23 2.921 14.701 2 12.031 2ZM17.878 16.299C17.633 16.988 16.453 17.618 15.887 17.702C15.377 17.778 14.732 17.81 14.022 17.584C13.591 17.447 13.039 17.265 12.333 16.96C9.362 15.677 7.422 12.686 7.274 12.489C7.126 12.292 6.067 10.885 6.067 9.431C6.067 7.977 6.83 7.263 7.101 6.967C7.372 6.671 7.692 6.597 7.889 6.597C8.086 6.597 8.283 6.599 8.455 6.607C8.637 6.616 8.881 6.538 9.121 7.115C9.367 7.707 9.958 9.161 10.032 9.309C10.106 9.457 10.155 9.629 10.056 9.826C9.958 10.023 9.908 10.146 9.761 10.319C9.613 10.491 9.45 10.704 9.318 10.836C9.17 10.984 9.016 11.145 9.188 11.441C9.36 11.737 9.953 12.704 10.831 13.487C11.96 14.494 12.912 14.806 13.208 14.954C13.504 15.102 13.676 15.077 13.849 14.88C14.022 14.683 14.588 14.017 14.785 13.721C14.982 13.425 15.179 13.475 15.45 13.573C15.721 13.672 17.174 14.387 17.47 14.535C17.766 14.683 17.963 14.757 18.037 14.88C18.111 15.003 18.111 15.61 17.878 16.299Z"/>
-                </svg>
-                Konsultasi lewat WhatsApp
-              </a>
-              <a href="mailto:hellositeasy@gmail.com" class="btn btn--light btn--lg" id="emailKontakBtn">
-                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="2"/>
-                  <path d="M3.5 7L12 13L20.5 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <span id="emailDisplayText">hellositeasy@gmail.com</span>
-              </a>
-            </div>
-          </div>
         </div>
       </div>
     </section>

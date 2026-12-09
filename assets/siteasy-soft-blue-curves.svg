@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="title desc">
+  <title id="title">Siteasy Soft Blue Curves</title>
+  <desc id="desc">Animated soft blue abstract curves on a warm off-white background.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F8F5"/>
+      <stop offset="1" stop-color="#EEF3F5"/>
+    </linearGradient>
+    <linearGradient id="waveA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DCEAF0" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#B9D0DC" stop-opacity=".54"/>
+    </linearGradient>
+    <linearGradient id="waveB" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E5E2EF" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#C9DCE5" stop-opacity=".5"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#7896A5" opacity=".22"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#base)"/>
+  <ellipse cx="1230" cy="170" rx="390" ry="250" fill="#DCE7EF" opacity=".52" filter="url(#blur)">
+    <animate attributeName="cx" values="1230;1160;1230" dur="24s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="170;220;170" dur="19s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="240" cy="760" rx="360" ry="230" fill="#E6E2ED" opacity=".55" filter="url(#blur)">
+    <animate attributeName="cx" values="240;330;240" dur="27s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <path fill="url(#waveA)" d="M0 565 C250 480 390 520 590 600 C810 690 980 680 1160 570 C1340 460 1470 445 1600 490 L1600 900 L0 900Z">
+    <animate attributeName="d" dur="22s" repeatCount="indefinite" values="M0 565 C250 480 390 520 590 600 C810 690 980 680 1160 570 C1340 460 1470 445 1600 490 L1600 900 L0 900Z;M0 600 C230 540 410 485 620 570 C830 655 1010 720 1190 610 C1370 500 1480 475 1600 525 L1600 900 L0 900Z;M0 565 C250 480 390 520 590 600 C810 690 980 680 1160 570 C1340 460 1470 445 1600 490 L1600 900 L0 900Z"/>
+  </path>
+  <path fill="url(#waveB)" d="M0 665 C210 600 390 625 590 700 C820 785 1030 760 1220 665 C1400 575 1510 580 1600 610 L1600 900 L0 900Z" opacity=".85">
+    <animate attributeName="d" dur="28s" repeatCount="indefinite" values="M0 665 C210 600 390 625 590 700 C820 785 1030 760 1220 665 C1400 575 1510 580 1600 610 L1600 900 L0 900Z;M0 690 C230 630 420 650 620 730 C840 810 1040 735 1240 690 C1410 625 1515 620 1600 650 L1600 900 L0 900Z;M0 665 C210 600 390 625 590 700 C820 785 1030 760 1220 665 C1400 575 1510 580 1600 610 L1600 900 L0 900Z"/>
+  </path>
+
+  <path d="M-40 430 C230 330 430 355 640 445 S1050 560 1280 420 S1510 330 1650 360" fill="none" stroke="#8EADBC" stroke-width="2" opacity=".35">
+    <animate attributeName="d" dur="25s" repeatCount="indefinite" values="M-40 430 C230 330 430 355 640 445 S1050 560 1280 420 S1510 330 1650 360;M-40 455 C230 375 430 315 640 420 S1050 535 1280 450 S1510 350 1650 385;M-40 430 C230 330 430 355 640 445 S1050 560 1280 420 S1510 330 1650 360"/>
+  </path>
+  <path d="M-20 470 C240 375 450 400 665 490 S1055 600 1300 470 S1515 390 1620 410" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".58"/>
+
+  <ellipse cx="800" cy="330" rx="560" ry="220" fill="url(#glow)" opacity=".35"/>
+  <rect x="1190" y="70" width="300" height="230" fill="url(#dots)" opacity=".5"/>
+  <g fill="none" stroke="#7896A5" opacity=".22" stroke-width="1.5">
+    <circle cx="1370" cy="210" r="74"><animate attributeName="r" values="74;82;74" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="1370" cy="210" r="104"><animate attributeName="r" values="104;112;104" dur="9s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
