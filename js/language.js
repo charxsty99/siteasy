@@ -530,14 +530,14 @@ function translatePackagePrices(lang) {
     deployment && deployment.value === "Deploy dengan Free Hosting";
 
   document.querySelectorAll(".package-modal__price[data-local][data-deploy]").forEach(price => {
-    if (lang !== "en") return;
-
     const amount = useDeployPrice
       ? price.dataset.deploy
       : price.dataset.local;
 
     if (amount) {
-      price.textContent = "Starting from " + amount.replace(/\.(?=\d{3}(?:\D|$))/g, ",");
+      price.textContent = lang === "en"
+        ? "Starting from " + amount.replace(/\.(?=\d{3}(?:\D|$))/g, ",")
+        : amount;
     }
   });
 }
@@ -557,7 +557,6 @@ function translatePage(lang) {
 
   // Terjemahkan announcement secara terpisah.
   translateAnnouncementMarquees(lang);
-  translatePackagePrices(lang);
 
   const walker = document.createTreeWalker(
     document.body,
@@ -604,6 +603,9 @@ function translatePage(lang) {
       }
     }
   }
+
+  // Harga paket diterjemahkan setelah teks asli tersimpan.
+  translatePackagePrices(lang);
 
   // ========================================
   // ACCESSIBILITY LABELS & PLACEHOLDERS
