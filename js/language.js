@@ -102,6 +102,9 @@ const translations = {
     "Mulai Buat Website": "Start Building Your Website",
 
     "Perlu Kamu Ketahui:": "Please Note:",
+    "Setiap proyek mendapatkan": "Each project receives a",
+    "Website beserta kode sumber akan diserahkan kepada pelanggan untuk":
+      "The website and source code will be handed over to the customer to be",
     "Siteasy menyediakan layanan pembuatan website hingga proses serah terima.":
       "Siteasy provides website development services through the final handover.",
     "garansi perbaikan bug selama 14 hari": "14-day bug-fix warranty",
@@ -112,6 +115,11 @@ const translations = {
     "dikelola secara mandiri": "managed independently",
 
     "Pilih Paket Website": "Choose a Website Package",
+    "Siteasy - Hak cipta dilindungi": "Siteasy - All rights reserved",
+    "Rp130.000": "Starting from Rp130,000",
+    "Rp205.000": "Starting from Rp205,000",
+    "Rp430.000": "Starting from Rp430,000",
+    "Rp505.000": "Starting from Rp505,000",
     "Pilih paket yang paling sesuai dengan kebutuhan website-mu.":
       "Choose the package that best fits your website needs.",
 
@@ -511,6 +519,35 @@ function translateAnnouncementMarquees(lang) {
 }
 
 
+
+// ========================================
+// PACKAGE PRICE TRANSLATION
+// ========================================
+
+function translatePackagePrices(lang) {
+  const deployment = document.querySelector("#packageDeployment");
+  const useDeployPrice =
+    deployment && deployment.value === "Deploy dengan Free Hosting";
+
+  document.querySelectorAll(".package-modal__price[data-local][data-deploy]").forEach(price => {
+    if (lang !== "en") return;
+
+    const amount = useDeployPrice
+      ? price.dataset.deploy
+      : price.dataset.local;
+
+    if (amount) {
+      price.textContent = "Starting from " + amount.replace(/\.(?=\d{3}(?:\D|$))/g, ",");
+    }
+  });
+}
+
+// Perbarui harga terjemahan setelah metode publikasi diubah.
+document.querySelector("#packageDeployment")?.addEventListener("change", () => {
+  const lang = localStorage.getItem("siteasy-language") === "en" ? "en" : "id";
+  translatePackagePrices(lang);
+});
+
 // ========================================
 // MAIN TRANSLATION
 // ========================================
@@ -520,6 +557,7 @@ function translatePage(lang) {
 
   // Terjemahkan announcement secara terpisah.
   translateAnnouncementMarquees(lang);
+  translatePackagePrices(lang);
 
   const walker = document.createTreeWalker(
     document.body,
