@@ -10,6 +10,7 @@ const translations = {
     "We're Open!": "We're Open!",
     "Beranda": "Home",
     "Layanan": "Services",
+    "Mulai Proyek": "Start a Project",
     "Pilih Website": "Choose a Website",
     "Cara Kerja": "How It Works",
     "Kontak": "Contact",
@@ -102,6 +103,16 @@ const translations = {
     "Mulai Buat Website": "Start Building Your Website",
 
     "Perlu Kamu Ketahui:": "Please Note:",
+    "Siteasy menyediakan layanan pembuatan website hingga proses serah terima. Setiap proyek mendapatkan":
+  "Siteasy provides website development services through the final handover. Every project comes with a",
+
+"sejak serah terima untuk kendala teknis yang berasal dari pengerjaan Siteasy dan sesuai dengan kesepakatan proyek. Setelah masa garansi berakhir,":
+  "from the handover date, covering technical issues caused by Siteasy's work and covered by the project agreement. After the warranty period ends,",
+
+". Website beserta kode sumber akan diserahkan kepada pelanggan untuk":
+  ". The website and source code will be handed over to the customer to be",
+
+"Konsultasi WhatsApp": "WhatsApp Consultation",
     "Setiap proyek mendapatkan": "Each project receives a",
     "Website beserta kode sumber akan diserahkan kepada pelanggan untuk":
       "The website and source code will be handed over to the customer to be",
@@ -585,7 +596,9 @@ function translatePage(lang) {
 
     if (!normalized) continue;
 
-    const translated = translations.en[normalized];
+    const translated =
+  translations.en[normalized] ||
+  translations.en[normalized.replace(/\s+/g, " ")];
 
     if (lang === "en" && translated) {
       const leadingWhitespace = original.match(/^\s*/)?.[0] || "";
@@ -753,15 +766,13 @@ const languageObserver = new MutationObserver(mutations => {
   if (translationObserverRunning) return;
 
   // Jalankan ulang hanya jika ada elemen baru.
-  const hasNewElements = mutations.some(mutation =>
-    [...mutation.addedNodes].some(node =>
-      node.nodeType === Node.ELEMENT_NODE ||
-      (
-        node.nodeType === Node.TEXT_NODE &&
-        node.parentElement?.closest(".announcement-marquee")
-      )
-    )
-  );
+const hasNewElements = mutations.some(mutation =>
+  mutation.type === "characterData" ||
+  [...mutation.addedNodes].some(node =>
+    node.nodeType === Node.ELEMENT_NODE ||
+    node.nodeType === Node.TEXT_NODE
+  )
+);
 
   if (!hasNewElements) return;
 
@@ -780,5 +791,6 @@ const languageObserver = new MutationObserver(mutations => {
 
 languageObserver.observe(document.body, {
   childList: true,
+  characterData: true,
   subtree: true
 });

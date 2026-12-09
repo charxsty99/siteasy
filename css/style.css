@@ -4077,8 +4077,16 @@ body {
   }
 }
 
-/* REMOVE HOME CONTACT CTA COMPLETELY */
+/* REMOVE HOME CONTACT CTA BACKGROUND */
 .contact-card {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.contact-card__decor,
+.contact-card__decor--1,
+.contact-card__decor--2 {
   display: none !important;
 }
 
@@ -4101,4 +4109,25 @@ body {
   .hero__visual {
     animation: none !important;
   }
+}
+
+.hero-preview-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* LOGO NAVBAR & FOOTER */
+.navbar .brand__image,
+.footer__brand .brand__image {
+  width: 150px;
+  height: auto;
+  max-height: none;
+}
+
+/* REVISI WARNA ANGKA 05 - TESTING */
+.step-num--5 {
+  color: #6B5CE7 !important;
 }
